@@ -1,0 +1,2260 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Best Sweet and Bekaree — Authentic Bengali Mishti, Doi & Fresh Bakery</title>
+  <!-- Google Fonts: Playfair Display & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            serif: ['"Playfair Display"', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'Inter', 'sans-serif'],
+          },
+          colors: {
+            sweet: {
+              ivory: '#FFFDF9',
+              almond: '#FAF3E8',
+              border: '#EBD9BE',
+              maroon: '#8B1E24',
+              maroonDark: '#691318',
+              saffron: '#D97706',
+              gold: '#F59E0B',
+              espresso: '#2C1810',
+              cocoa: '#5C4033',
+              pistachio: '#15803D',
+            }
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    /* Custom Artisanal Boutique Styling */
+    body {
+      background-color: #FFFDF9;
+      color: #2C1810;
+    }
+
+    .saffron-btn {
+      background: linear-gradient(135deg, #D97706 0%, #F59E0B 55%, #B45309 100%);
+      background-size: 180% 180%;
+      transition: transform 0.2s ease, box-shadow 0.25s ease, background-position 0.35s ease;
+    }
+
+    .saffron-btn:hover {
+      background-position: right center;
+      transform: translateY(-1px);
+      box-shadow: 0 10px 22px -6px rgba(217, 119, 6, 0.45);
+    }
+
+    .maroon-btn {
+      background: linear-gradient(135deg, #8B1E24 0%, #A9252D 100%);
+      transition: transform 0.2s ease, box-shadow 0.25s ease;
+    }
+
+    .maroon-btn:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 10px 22px -6px rgba(139, 30, 36, 0.4);
+    }
+
+    .boutique-card {
+      border-radius: 18px;
+      background-color: #FAF3E8;
+      border: 1px solid #EBD9BE;
+      transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.25s ease, border-color 0.25s ease;
+    }
+
+    .boutique-card:hover {
+      transform: translateY(-4px);
+      border-color: #E3B874;
+      box-shadow: 0 16px 32px -12px rgba(44, 24, 16, 0.14), 0 6px 14px -6px rgba(217, 119, 6, 0.16);
+    }
+
+    .weight-chip {
+      transition: all 0.18s ease;
+    }
+
+    .weight-chip.active {
+      background-color: #8B1E24;
+      color: #FFFDF9;
+      border-color: #8B1E24;
+      box-shadow: 0 4px 10px -3px rgba(139, 30, 36, 0.35);
+    }
+
+    /* Hide scrollbars on horizontal filter strips */
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+
+    /* Print Invoice Styling */
+    @media print {
+      body * { visibility: hidden; }
+      #printableReceiptBox, #printableReceiptBox * { visibility: visible; }
+      #printableReceiptBox {
+        position: fixed;
+        left: 0;
+        top: 0;
+        width: 100%;
+        background: #FFFDF9 !important;
+        color: #2C1810 !important;
+        padding: 28px;
+      }
+      .no-print { display: none !important; }
+    }
+  </style>
+</head>
+<body class="bg-sweet-ivory text-sweet-espresso font-sans antialiased selection:bg-sweet-gold/25 selection:text-sweet-maroon">
+
+  <!-- Top Announcement Ribbon -->
+  <div class="bg-sweet-maroon text-amber-50 text-xs py-2 px-4 text-center font-medium tracking-wide">
+    <span>🍯 Freshly Prepared Every Morning at 7:00 AM • Use Code <strong class="text-amber-300 font-bold">SWEET10</strong> for 10% Off First Order</span>
+  </div>
+
+  <!-- Sticky Top Navigation Bar -->
+  <header class="sticky top-0 z-40 w-full backdrop-blur-xl bg-sweet-ivory/95 border-b border-sweet-border shadow-2xs">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16 sm:h-20 gap-3">
+
+        <!-- Brand Logo + Custom Golden Lotus/Sweet-Platter Emblem -->
+        <button onclick="navigateTo('home')" class="flex items-center gap-2.5 group text-left shrink-0 focus:outline-none">
+          <div class="w-10 h-10 sm:w-11 sm:h-11 rounded-2xl bg-sweet-almond border border-sweet-border flex items-center justify-center shadow-xs group-hover:scale-105 transition-transform">
+            <svg class="w-7 h-7" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <defs>
+                <linearGradient id="lotusGold" x1="4" y1="4" x2="32" y2="32" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#F59E0B" />
+                  <stop offset="55%" stop-color="#D97706" />
+                  <stop offset="100%" stop-color="#8B1E24" />
+                </linearGradient>
+              </defs>
+              <!-- Lotus Petals -->
+              <path d="M18 7C15.5 11.5 15.5 16.5 18 20C20.5 16.5 20.5 11.5 18 7Z" fill="url(#lotusGold)" />
+              <path d="M11 11C10.5 15.5 12.5 19 16.5 20.5C15.5 16.2 13.5 13 11 11Z" fill="#F59E0B" />
+              <path d="M25 11C22.5 13 20.5 16.2 19.5 20.5C23.5 19 25.5 15.5 25 11Z" fill="#D97706" />
+              <!-- Sweet Platter Bowl -->
+              <path d="M7 22H29C28 26.8 23.6 29.5 18 29.5C12.4 29.5 8 26.8 7 22Z" fill="#8B1E24" />
+              <path d="M12 31H24" stroke="#D97706" stroke-width="2.2" stroke-linecap="round" />
+            </svg>
+          </div>
+          <div>
+            <span class="font-serif font-extrabold text-base sm:text-xl tracking-tight text-sweet-maroon block leading-none">Best Sweet <span class="text-sweet-saffron">&amp; Bekaree</span></span>
+            <span class="text-[10px] sm:text-[11px] font-medium text-sweet-cocoa tracking-wider uppercase">Authentic Mishti &amp; Artisanal Bakery</span>
+          </div>
+        </button>
+
+        <!-- Desktop Navigation Links -->
+        <nav class="hidden xl:flex items-center gap-1 bg-sweet-almond/90 p-1.5 rounded-full border border-sweet-border">
+          <button onclick="navigateTo('home')" data-nav="home" class="nav-pill px-3.5 py-1.5 rounded-full text-xs font-bold transition-all">Home</button>
+          <button onclick="navigateTo('categories')" data-nav="categories" class="nav-pill px-3.5 py-1.5 rounded-full text-xs font-bold transition-all">Categories</button>
+          <button onclick="navigateTo('products')" data-nav="products" class="nav-pill px-3.5 py-1.5 rounded-full text-xs font-bold transition-all">All Sweets &amp; Bakery (20+)</button>
+          <button onclick="navigateTo('gifts')" data-nav="gifts" class="nav-pill px-3.5 py-1.5 rounded-full text-xs font-bold transition-all">Gift Boxes</button>
+          <button onclick="navigateTo('contact')" data-nav="contact" class="nav-pill px-3.5 py-1.5 rounded-full text-xs font-bold transition-all">Contact</button>
+        </nav>
+
+        <!-- Compact Header Search Bar (Tablet/Desktop) -->
+        <form onsubmit="handleHeaderSearch(event)" class="hidden md:flex items-center bg-sweet-almond border border-sweet-border rounded-full px-3 py-1.5 w-48 lg:w-56 focus-within:border-sweet-saffron transition-colors">
+          <svg class="w-4 h-4 text-sweet-cocoa shrink-0 mr-1.5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+          <input id="headerSearchInput" type="text" placeholder="Search mishti, doi, cake..." class="bg-transparent text-xs w-full focus:outline-none text-sweet-espresso placeholder:text-sweet-cocoa/70" />
+        </form>
+
+        <!-- Right Controls: Currency Toggle, Cart Badge, Order Now CTA, Mobile Hamburger -->
+        <div class="flex items-center gap-2 shrink-0">
+          <!-- Currency Toggle (BDT ৳ default / USD $ optional) -->
+          <button onclick="toggleCurrency()" title="Toggle BDT ৳ / USD $" class="px-2.5 sm:px-3 py-1.5 rounded-full text-xs font-bold bg-sweet-almond border border-sweet-border hover:border-sweet-saffron transition-colors flex items-center gap-1">
+            <span id="currencySymbolBadge">৳ BDT</span>
+          </button>
+
+          <!-- Cart Icon with Live Count Badge -->
+          <button onclick="toggleCartDrawer(true)" aria-label="Open Cart Drawer" class="relative w-10 h-10 rounded-full bg-sweet-almond border border-sweet-border hover:border-sweet-maroon flex items-center justify-center transition-colors">
+            <svg class="w-5 h-5 text-sweet-maroon" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"/></svg>
+            <span id="headerCartCount" class="absolute -top-1 -right-1 min-w-[20px] h-5 px-1 rounded-full bg-sweet-maroon text-amber-50 text-[11px] font-bold flex items-center justify-center shadow">0</span>
+          </button>
+
+          <!-- Quick Order Fresh Now CTA -->
+          <button onclick="navigateTo('order')" class="hidden sm:inline-flex items-center gap-1.5 px-4 sm:px-5 py-2.5 rounded-full saffron-btn text-white text-xs sm:text-sm font-bold shadow-xs cursor-pointer">
+            <span>Order Fresh Now</span>
+          </button>
+
+          <!-- Mobile Hamburger Button -->
+          <button onclick="toggleMobileDrawer(true)" aria-label="Open Menu" class="xl:hidden w-10 h-10 rounded-full bg-sweet-almond border border-sweet-border flex items-center justify-center text-sweet-espresso">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Client-Side View Container -->
+  <main id="mainView" class="min-h-[calc(100vh-140px)]">
+    <!-- Dynamic pages render here -->
+  </main>
+
+  <!-- Warm Heritage Maroon / Espresso Footer -->
+  <footer class="bg-[#2C1810] text-amber-50/90 border-t-4 border-sweet-saffron mt-20">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10">
+        <!-- Brand Story Column -->
+        <div class="lg:col-span-4 space-y-4">
+          <div class="flex items-center gap-2.5">
+            <div class="w-10 h-10 rounded-2xl bg-sweet-almond flex items-center justify-center">
+              <svg class="w-6 h-6" viewBox="0 0 36 36" fill="none">
+                <path d="M18 7C15.5 11.5 15.5 16.5 18 20C20.5 16.5 20.5 11.5 18 7Z" fill="#D97706" />
+                <path d="M7 22H29C28 26.8 23.6 29.5 18 29.5C12.4 29.5 8 26.8 7 22Z" fill="#8B1E24" />
+              </svg>
+            </div>
+            <span class="font-serif font-extrabold text-xl text-white">Best Sweet <span class="text-amber-400">&amp; Bekaree</span></span>
+          </div>
+          <p class="text-sm text-amber-100/75 leading-relaxed">
+            Celebrating heritage Bengali mishti craftsmanship, matka doyee, shondesh, and daily oven-fresh bakery delights made with 100% pure milk and traditional recipes.
+          </p>
+          <!-- Social Media Links -->
+          <div class="flex items-center gap-3 pt-1">
+            <a href="#facebook" onclick="event.preventDefault(); showToast('Following Best Sweet and Bekaree on Facebook!')" aria-label="Facebook" class="w-9 h-9 rounded-full bg-white/10 hover:bg-sweet-saffron flex items-center justify-center transition-colors">
+              <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg>
+            </a>
+            <a href="#instagram" onclick="event.preventDefault(); showToast('Following Best Sweet and Bekaree on Instagram!')" aria-label="Instagram" class="w-9 h-9 rounded-full bg-white/10 hover:bg-sweet-saffron flex items-center justify-center transition-colors">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>
+            </a>
+            <a href="#youtube" onclick="event.preventDefault(); showToast('Opening Best Sweet and Bekaree Kitchen Stories!')" aria-label="YouTube" class="w-9 h-9 rounded-full bg-white/10 hover:bg-sweet-saffron flex items-center justify-center transition-colors">
+              <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M23.5 6.2a3 3 0 00-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 00.5 6.2 31.4 31.4 0 000 12a31.4 31.4 0 00.5 5.8 3 3 0 002.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 002.1-2.1A31.4 31.4 0 0024 12a31.4 31.4 0 00-.5-5.8zM9.6 15.6V8.4l6.3 3.6-6.3 3.6z"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="lg:col-span-2 space-y-3">
+          <h4 class="font-serif font-bold text-base text-amber-300">Quick Links</h4>
+          <ul class="space-y-2 text-sm text-amber-100/80">
+            <li><button onclick="navigateTo('home')" class="hover:text-amber-300 transition-colors">Home</button></li>
+            <li><button onclick="navigateTo('categories')" class="hover:text-amber-300 transition-colors">Categories</button></li>
+            <li><button onclick="navigateTo('products')" class="hover:text-amber-300 transition-colors">All Sweets &amp; Bakery</button></li>
+            <li><button onclick="navigateTo('gifts')" class="hover:text-amber-300 transition-colors">Festive Gift Boxes</button></li>
+            <li><button onclick="navigateTo('cart')" class="hover:text-amber-300 transition-colors">Shopping Cart</button></li>
+            <li><button onclick="navigateTo('order')" class="hover:text-amber-300 transition-colors">Order &amp; Track</button></li>
+            <li><button onclick="navigateTo('contact')" class="hover:text-amber-300 transition-colors">Contact Us</button></li>
+          </ul>
+        </div>
+
+        <!-- Popular Categories -->
+        <div class="lg:col-span-3 space-y-3">
+          <h4 class="font-serif font-bold text-base text-amber-300">Popular Delicacies</h4>
+          <ul class="space-y-2 text-sm text-amber-100/80">
+            <li><button onclick="selectCategoryAndGo('Traditional Chhana Sweets')" class="hover:text-amber-300 transition-colors">Chom Chom &amp; Roshogolla</button></li>
+            <li><button onclick="selectCategoryAndGo('Creamy & Milk Delicacies')" class="hover:text-amber-300 transition-colors">Rashomalayee &amp; Bogura Doyee</button></li>
+            <li><button onclick="selectCategoryAndGo('Fried & Syrup Specials')" class="hover:text-amber-300 transition-colors">Shahi Kalojam &amp; Jilapi</button></li>
+            <li><button onclick="selectCategoryAndGo('Sandesh & Dry Mishti')" class="hover:text-amber-300 transition-colors">Kachagolla &amp; Nolen Gur Shondesh</button></li>
+            <li><button onclick="selectCategoryAndGo('Fresh Bakery, Biscuits & Cakes')" class="hover:text-amber-300 transition-colors">Bakery, Biscuits &amp; Cakes</button></li>
+          </ul>
+        </div>
+
+        <!-- Festive Newsletter Signup -->
+        <div class="lg:col-span-3 space-y-3">
+          <h4 class="font-serif font-bold text-base text-amber-300">Festive &amp; Nolen Gur Alerts</h4>
+          <p class="text-xs text-amber-100/75 leading-relaxed">Subscribe for seasonal Nolen Gur releases, Eid &amp; Puja gift hampers, and 10% member coupons.</p>
+          <form onsubmit="handleNewsletterSignup(event)" class="space-y-2.5">
+            <input type="email" required placeholder="your@email.com" class="w-full px-4 py-2.5 rounded-full text-xs bg-white/10 border border-amber-200/25 text-white placeholder:text-amber-100/50 focus:outline-none focus:border-amber-400" />
+            <button type="submit" class="w-full py-2.5 px-5 rounded-full saffron-btn text-white text-xs font-bold">
+              Join Sweet Club
+            </button>
+          </form>
+        </div>
+      </div>
+
+      <div class="mt-12 pt-6 border-t border-amber-100/15 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-amber-100/65">
+        <p>© 2026 Best Sweet and Bekaree. All rights reserved.</p>
+        <p>Open Daily: 8:00 AM – 11:00 PM • Promo Code: <strong class="text-amber-300">SWEET10</strong></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Slide-Over Cart Drawer -->
+  <div id="cartDrawerOverlay" onclick="toggleCartDrawer(false)" class="fixed inset-0 z-50 bg-black/45 backdrop-blur-2xs hidden opacity-0 transition-opacity duration-300"></div>
+  <aside id="cartDrawerPanel" class="fixed top-0 right-0 z-50 h-full w-full max-w-md bg-sweet-ivory border-l border-sweet-border shadow-2xl transform translate-x-full transition-transform duration-300 flex flex-col">
+    <div class="p-5 border-b border-sweet-border bg-sweet-almond flex items-center justify-between">
+      <div class="flex items-center gap-2">
+        <h3 class="font-serif font-bold text-lg text-sweet-maroon">Your Sweet Basket</h3>
+        <span id="drawerItemBadge" class="px-2.5 py-0.5 rounded-full text-xs font-bold bg-sweet-maroon text-amber-50">0</span>
+      </div>
+      <button onclick="toggleCartDrawer(false)" class="w-9 h-9 rounded-full bg-white border border-sweet-border flex items-center justify-center hover:bg-sweet-maroon hover:text-white transition-colors">
+        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+      </button>
+    </div>
+
+    <div id="drawerCartList" class="flex-1 overflow-y-auto p-5 space-y-3.5"></div>
+
+    <div class="p-5 border-t border-sweet-border bg-sweet-almond space-y-3">
+      <div class="flex items-center justify-between text-sm">
+        <span class="text-sweet-cocoa font-medium">Subtotal</span>
+        <span id="drawerSubtotalText" class="font-display font-extrabold text-lg text-sweet-maroon">৳0</span>
+      </div>
+      <div class="grid grid-cols-2 gap-2.5">
+        <button onclick="toggleCartDrawer(false); navigateTo('cart')" class="py-2.5 px-4 rounded-full border border-sweet-border bg-white text-xs font-bold text-sweet-espresso hover:border-sweet-saffron transition-colors">
+          Full Cart Page
+        </button>
+        <button onclick="toggleCartDrawer(false); navigateTo('order')" class="py-2.5 px-4 rounded-full saffron-btn text-white text-xs font-bold">
+          Checkout Now
+        </button>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Mobile Navigation Drawer -->
+  <div id="mobileDrawerOverlay" onclick="toggleMobileDrawer(false)" class="fixed inset-0 z-50 bg-black/45 hidden"></div>
+  <aside id="mobileDrawerPanel" class="fixed top-0 left-0 z-50 h-full w-72 bg-sweet-ivory border-r border-sweet-border shadow-2xl transform -translate-x-full transition-transform duration-300 flex flex-col p-5">
+    <div class="flex items-center justify-between pb-4 border-b border-sweet-border">
+      <span class="font-serif font-extrabold text-base text-sweet-maroon">Best Sweet &amp; Bekaree</span>
+      <button onclick="toggleMobileDrawer(false)" class="w-8 h-8 rounded-full bg-sweet-almond border border-sweet-border flex items-center justify-center">
+        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+      </button>
+    </div>
+
+    <form onsubmit="handleMobileSearch(event)" class="mt-4 flex items-center bg-sweet-almond border border-sweet-border rounded-full px-3 py-2">
+      <input id="mobileSearchInput" type="text" placeholder="Search sweets or bakery..." class="bg-transparent text-xs w-full focus:outline-none" />
+      <button type="submit" class="text-xs font-bold text-sweet-maroon px-1">Go</button>
+    </form>
+
+    <nav class="flex flex-col gap-1.5 py-4 flex-1 text-sm font-semibold">
+      <button onclick="toggleMobileDrawer(false); navigateTo('home')" class="text-left px-4 py-2.5 rounded-2xl hover:bg-sweet-almond">Home</button>
+      <button onclick="toggleMobileDrawer(false); navigateTo('categories')" class="text-left px-4 py-2.5 rounded-2xl hover:bg-sweet-almond">Categories (5)</button>
+      <button onclick="toggleMobileDrawer(false); navigateTo('products')" class="text-left px-4 py-2.5 rounded-2xl hover:bg-sweet-almond">All Sweets &amp; Bakery (20+)</button>
+      <button onclick="toggleMobileDrawer(false); navigateTo('gifts')" class="text-left px-4 py-2.5 rounded-2xl hover:bg-sweet-almond">Festive Gift Boxes</button>
+      <button onclick="toggleMobileDrawer(false); navigateTo('cart')" class="text-left px-4 py-2.5 rounded-2xl hover:bg-sweet-almond">Add to Cart Page</button>
+      <button onclick="toggleMobileDrawer(false); navigateTo('order')" class="text-left px-4 py-2.5 rounded-2xl hover:bg-sweet-almond">Order &amp; Track</button>
+      <button onclick="toggleMobileDrawer(false); navigateTo('contact')" class="text-left px-4 py-2.5 rounded-2xl hover:bg-sweet-almond">Contact Us</button>
+    </nav>
+
+    <button onclick="toggleMobileDrawer(false); navigateTo('order')" class="w-full py-3 rounded-full saffron-btn text-white font-bold text-xs">
+      Order Fresh Now
+    </button>
+  </aside>
+
+  <!-- Product Details Modal (Ingredients, Shelf Life, Storage, Nutrition) -->
+  <div id="productModalBackdrop" onclick="closeProductModal()" class="fixed inset-0 z-50 bg-black/55 backdrop-blur-2xs hidden items-center justify-center p-4 overflow-y-auto">
+    <div id="productModalCard" onclick="event.stopPropagation()" class="w-full max-w-2xl rounded-3xl bg-sweet-ivory border border-sweet-border shadow-2xl overflow-hidden my-8">
+      <!-- Dynamic details injected here -->
+    </div>
+  </div>
+
+  <!-- Toast Notification Stack -->
+  <div id="toastStack" class="fixed bottom-5 right-5 z-50 flex flex-col gap-2 pointer-events-none"></div>
+
+  <script>
+    // =========================================================================
+    // 1. CATEGORIES, WEIGHT MULTIPLIERS & 20+ AUTHENTIC PRODUCTS DATA
+    // =========================================================================
+    const WEIGHT_OPTIONS = [
+      { label: '500g', mult: 1.0 },
+      { label: '1kg',  mult: 1.9 },
+      { label: '2kg',  mult: 3.6 }
+    ];
+
+    const CATEGORIES = [
+      {
+        id: 'Traditional Chhana Sweets',
+        short: 'Chom Chom & Roshogolla',
+        tagline: 'Soft chhana soaked in aromatic cardamom & gur syrups',
+        image: 'https://images.unsplash.com/photo-1666190092159-e30cf0bf6c22?auto=format&fit=crop&w=800&q=80',
+        count: 4
+      },
+      {
+        id: 'Creamy & Milk Delicacies',
+        short: 'Rashomalayee & Doyee',
+        tagline: 'Slow-reduced rabri malai & earthen-pot Bogura doyee',
+        image: 'https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=800&q=80',
+        count: 4
+      },
+      {
+        id: 'Sandesh & Dry Mishti',
+        short: 'Kachagolla & Shondesh',
+        tagline: 'Melt-in-mouth Natore kachagolla & Nolen Gur shondesh',
+        image: 'https://images.unsplash.com/photo-1589119908995-c6837fa14848?auto=format&fit=crop&w=800&q=80',
+        count: 4
+      },
+      {
+        id: 'Fried & Syrup Specials',
+        short: 'Kalojam & Jilapi',
+        tagline: 'Rich mawa-stuffed kalojam, pantua & crisp pure-ghee jilapi',
+        image: 'https://images.unsplash.com/photo-1571115177098-24ec42ed204d?auto=format&fit=crop&w=800&q=80',
+        count: 4
+      },
+      {
+        id: 'Fresh Bakery, Biscuits & Cakes',
+        short: 'Bakery & Cakes',
+        tagline: 'Flaky bakarkhani, butter pound cakes & savory puff patties',
+        image: 'https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=800&q=80',
+        count: 4
+      }
+    ];
+
+    // Base prices are in BDT (৳) for 500g / default box; USD is converted cleanly
+    const PRODUCTS = [
+      {
+        id: 1,
+        name: 'Porabari Special Brown Chom Chom',
+        category: 'Traditional Chhana Sweets',
+        basePriceBDT: 480,
+        rating: 4.9,
+        reviews: 342,
+        popular: true,
+        isGiftBox: false,
+        shortDesc: 'Signature caramelized brown chom chom with rich milk-mawa core and balanced syrup.',
+        image: 'https://images.unsplash.com/photo-1666190092159-e30cf0bf6c22?auto=format&fit=crop&w=800&q=80',
+        ingredients: 'Fresh cow milk chhana, pure mawa, green cardamom, sugar syrup.',
+        shelfLife: '4 days at room temp • 8 days refrigerated',
+        storage: 'Keep in airtight container away from direct sunlight.',
+        nutrition: 'Approx. 285 kcal per 100g • Rich in dairy calcium & protein'
+      },
+      {
+        id: 2,
+        name: 'White Malai Chom Chom with Mawa Coating',
+        category: 'Traditional Chhana Sweets',
+        basePriceBDT: 520,
+        rating: 4.9,
+        reviews: 218,
+        popular: true,
+        isGiftBox: false,
+        shortDesc: 'Delicate ivory chom chom rolled in grated milk mawa and topped with crushed pistachios.',
+        image: 'https://images.unsplash.com/photo-1589119908995-c6837fa14848?auto=format&fit=crop&w=800&q=80',
+        ingredients: 'Cow milk chhana, sweetened mawa granules, pistachio slivers, rose water.',
+        shelfLife: '3 days at room temp • 7 days refrigerated',
+        storage: 'Refrigerate for extra-fresh mawa texture.',
+        nutrition: 'Approx. 298 kcal per 100g • Dairy & nut energy'
+      },
+      {
+        id: 3,
+        name: 'Classic Spongy White Roshogolla',
+        category: 'Traditional Chhana Sweets',
+        basePriceBDT: 420,
+        rating: 4.8,
+        reviews: 410,
+        popular: true,
+        isGiftBox: false,
+        shortDesc: 'Feather-light, juicy white roshogolla spheres steeped in light cardamom-infused syrup.',
+        image: 'https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=800&q=80',
+        ingredients: 'Pure cow milk chhana, cane sugar, crushed green elaichi.',
+        shelfLife: '4 days at room temp • 7 days refrigerated',
+        storage: 'Store upright in provided leak-proof jar/box.',
+        nutrition: 'Approx. 210 kcal per 100g • Low-fat chhana sponge'
+      },
+      {
+        id: 4,
+        name: 'Baked Gur (Date Palm Jaggery) Roshogolla',
+        category: 'Traditional Chhana Sweets',
+        basePriceBDT: 540,
+        rating: 4.9,
+        reviews: 195,
+        popular: false,
+        isGiftBox: false,
+        shortDesc: 'Soft chhana roshogolla infused with smoky, aromatic Khejur Gur (date palm jaggery).',
+        image: 'https://images.unsplash.com/photo-1571115177098-24ec42ed204d?auto=format&fit=crop&w=800&q=80',
+        ingredients: 'Fresh chhana, authentic Khejur Gur, organic cardamom.',
+        shelfLife: '3 days at room temp • 7 days refrigerated',
+        storage: 'Keep chilled in refrigerator for best caramel aroma.',
+        nutrition: 'Approx. 245 kcal per 100g • Natural gur minerals'
+      },
+      {
+        id: 5,
+        name: 'Royal Shahi Kalojam (Stuffed with Mawa)',
+        category: 'Fried & Syrup Specials',
+        basePriceBDT: 550,
+        rating: 4.9,
+        reviews: 289,
+        popular: true,
+        isGiftBox: false,
+        shortDesc: 'Deep mahogany-hued kalojam stuffed with rich khoya-mawa and glazed in warm syrup.',
+        image: 'https://images.unsplash.com/photo-1571115177098-24ec42ed204d?auto=format&fit=crop&w=800&q=80',
+        ingredients: 'Chhana, khoya mawa filling, pure ghee, saffron-cardamom syrup.',
+        shelfLife: '5 days at room temp • 10 days refrigerated',
+        storage: 'Warm slightly for 15 seconds if desired.',
+        nutrition: 'Approx. 320 kcal per 100g • Rich milk & mawa dessert'
+      },
+      {
+        id: 6,
+        name: 'Mini Baby Kalojam Platter',
+        category: 'Fried & Syrup Specials',
+        basePriceBDT: 460,
+        rating: 4.8,
+        reviews: 154,
+        popular: false,
+        isGiftBox: false,
+        shortDesc: 'Bite-sized, syrup-soaked mini kalojams ideal for family gatherings and celebrations.',
+        image: 'https://images.unsplash.com/photo-1666190092159-e30cf0bf6c22?auto=format&fit=crop&w=800&q=80',
+        ingredients: 'Chhana, semolina hint, pure ghee, cardamom syrup.',
+        shelfLife: '5 days at room temp • 10 days refrigerated',
+        storage: 'Store in cool, dry spot or fridge.',
+        nutrition: 'Approx. 295 kcal per 100g'
+      },
+      {
+        id: 7,
+        name: 'Crispy Pure Ghee Shahi Jilapi',
+        category: 'Fried & Syrup Specials',
+        basePriceBDT: 490,
+        rating: 4.9,
+        reviews: 267,
+        popular: true,
+        isGiftBox: false,
+        shortDesc: 'Spiral golden-amber jilapis fried in pure ghee with a crisp outer shell and juicy center.',
+        image: 'https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=800&q=80',
+        ingredients: 'Fermented batter, pure cow ghee, saffron & cardamom syrup.',
+        shelfLife: '2 days crisp • 4 days covered',
+        storage: 'Best enjoyed fresh; avoid humid open air.',
+        nutrition: 'Approx. 340 kcal per 100g'
+      },
+      {
+        id: 8,
+        name: 'Traditional Pantua / Langcha',
+        category: 'Fried & Syrup Specials',
+        basePriceBDT: 470,
+        rating: 4.7,
+        reviews: 132,
+        popular: false,
+        isGiftBox: false,
+        shortDesc: 'Classic Bengal-style golden-brown pantua with tender chhana interior and sweet glaze.',
+        image: 'https://images.unsplash.com/photo-1589119908995-c6837fa14848?auto=format&fit=crop&w=800&q=80',
+        ingredients: 'Cow milk chhana, mawa, ghee, sugar syrup.',
+        shelfLife: '5 days at room temp • 10 days refrigerated',
+        storage: 'Keep covered in airtight box.',
+        nutrition: 'Approx. 310 kcal per 100g'
+      },
+      {
+        id: 9,
+        name: 'Comilla-Style Creamy Rashomalayee',
+        category: 'Creamy & Milk Delicacies',
+        basePriceBDT: 620,
+        rating: 5.0,
+        reviews: 475,
+        popular: true,
+        isGiftBox: false,
+        shortDesc: 'Mini chhana patties swimming in thick, slow-simmered rabri milk cream with pistachios.',
+        image: 'https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=800&q=80',
+        ingredients: 'Full-cream cow milk rabri, soft chhana discs, pistachios, cardamom.',
+        shelfLife: '2–3 days refrigerated',
+        storage: 'Always keep chilled between 2°C and 6°C.',
+        nutrition: 'Approx. 270 kcal per 100g • High dairy richness'
+      },
+      {
+        id: 10,
+        name: 'Saffron & Pistachio Kesar Rasmalai',
+        category: 'Creamy & Milk Delicacies',
+        basePriceBDT: 680,
+        rating: 4.9,
+        reviews: 204,
+        popular: false,
+        isGiftBox: true,
+        shortDesc: 'Royal kesar-infused malai cream with tender rasmalai dumplings and roasted almonds.',
+        image: 'https://images.unsplash.com/photo-1589119908995-c6837fa14848?auto=format&fit=crop&w=800&q=80',
+        ingredients: 'Cow milk, Kashmiri saffron strands, almonds, pistachios, chhana.',
+        shelfLife: '2–3 days refrigerated',
+        storage: 'Keep chilled in refrigerator.',
+        nutrition: 'Approx. 285 kcal per 100g'
+      },
+      {
+        id: 11,
+        name: 'Bogura Special Shahi Mishti Doyee (Clay Pot)',
+        category: 'Creamy & Milk Delicacies',
+        basePriceBDT: 450,
+        rating: 5.0,
+        reviews: 520,
+        popular: true,
+        isGiftBox: true,
+        shortDesc: 'Thick, set caramelized sweet yogurt fermented in a traditional porous clay matka.',
+        image: 'https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=800&q=80',
+        ingredients: 'Pure reduced cow milk, caramelized sugar, live yogurt culture.',
+        shelfLife: '4–5 days refrigerated',
+        storage: 'Keep refrigerated; eat chilled with a spoon.',
+        nutrition: 'Approx. 195 kcal per 100g • Natural probiotics'
+      },
+      {
+        id: 12,
+        name: 'Creamy Plain Tok Doyee (Sour Yogurt)',
+        category: 'Creamy & Milk Delicacies',
+        basePriceBDT: 360,
+        rating: 4.8,
+        reviews: 168,
+        popular: false,
+        isGiftBox: false,
+        shortDesc: 'Smooth, unsweetened traditional sour curd great for health bowls, borhani & cooking.',
+        image: 'https://images.unsplash.com/photo-1571212515416-fef01fc43637?auto=format&fit=crop&w=800&q=80',
+        ingredients: '100% pure cow milk, active yogurt starter culture.',
+        shelfLife: '5 days refrigerated',
+        storage: 'Store chilled in refrigerator.',
+        nutrition: 'Approx. 95 kcal per 100g • Low sugar & probiotic'
+      },
+      {
+        id: 13,
+        name: 'Natore Authentic Kachagolla',
+        category: 'Sandesh & Dry Mishti',
+        basePriceBDT: 530,
+        rating: 4.9,
+        reviews: 241,
+        popular: true,
+        isGiftBox: false,
+        shortDesc: 'Velvety, lightly cooked fresh chhana sandesh with delicate sweetness and melt-away finish.',
+        image: 'https://images.unsplash.com/photo-1589119908995-c6837fa14848?auto=format&fit=crop&w=800&q=80',
+        ingredients: 'Freshly curdled cow milk chhana, fine sugar, subtle cardamom.',
+        shelfLife: '2–3 days refrigerated',
+        storage: 'Keep chilled; consume fresh for peak softness.',
+        nutrition: 'Approx. 240 kcal per 100g'
+      },
+      {
+        id: 14,
+        name: 'Nolen Gur (Winter Jaggery) Korapak Shondesh',
+        category: 'Sandesh & Dry Mishti',
+        basePriceBDT: 590,
+        rating: 4.9,
+        reviews: 187,
+        popular: false,
+        isGiftBox: true,
+        shortDesc: 'Firm-textured traditional korapak sandesh crafted with fragrant seasonal Nolen Gur.',
+        image: 'https://images.unsplash.com/photo-1666190092159-e30cf0bf6c22?auto=format&fit=crop&w=800&q=80',
+        ingredients: 'Cow milk chhana, date palm Nolen Gur, ghee.',
+        shelfLife: '6 days at room temp • 12 days refrigerated',
+        storage: 'Store in cool airtight box.',
+        nutrition: 'Approx. 265 kcal per 100g'
+      },
+      {
+        id: 15,
+        name: 'Soft Butter & Pistachio Kacha Shondesh',
+        category: 'Sandesh & Dry Mishti',
+        basePriceBDT: 560,
+        rating: 4.8,
+        reviews: 146,
+        popular: false,
+        isGiftBox: false,
+        shortDesc: 'Supple, creamy sandesh blended with dairy butter and garnished with green pistachios.',
+        image: 'https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=800&q=80',
+        ingredients: 'Cow milk chhana, dairy butter, sugar, green pistachios.',
+        shelfLife: '3 days refrigerated',
+        storage: 'Keep refrigerated.',
+        nutrition: 'Approx. 275 kcal per 100g'
+      },
+      {
+        id: 16,
+        name: 'Saffron Pera Shondesh',
+        category: 'Sandesh & Dry Mishti',
+        basePriceBDT: 510,
+        rating: 4.8,
+        reviews: 129,
+        popular: false,
+        isGiftBox: true,
+        shortDesc: 'Hand-pressed golden pera medallions flavored with saffron, cardamom, and roasted milk solids.',
+        image: 'https://images.unsplash.com/photo-1571115177098-24ec42ed204d?auto=format&fit=crop&w=800&q=80',
+        ingredients: 'Milk solids (khoya), saffron, cardamom, sugar.',
+        shelfLife: '7 days at room temp • 14 days refrigerated',
+        storage: 'Store in dry airtight container.',
+        nutrition: 'Approx. 290 kcal per 100g'
+      },
+      {
+        id: 17,
+        name: 'Pure Butter Bakarkhani & Dry Cake Biscuits',
+        category: 'Fresh Bakery, Biscuits & Cakes',
+        basePriceBDT: 320,
+        rating: 4.8,
+        reviews: 278,
+        popular: true,
+        isGiftBox: false,
+        shortDesc: 'Crisp, flaky tea-time bakarkhani and golden butter dry biscuits baked fresh every morning.',
+        image: 'https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=800&q=80',
+        ingredients: 'Refined wheat flour, real butter, sesame seeds, sugar, eggs.',
+        shelfLife: '15 days in airtight tin/box',
+        storage: 'Keep sealed in a dry place to preserve crispness.',
+        nutrition: 'Approx. 390 kcal per 100g'
+      },
+      {
+        id: 18,
+        name: 'Vanilla & Chocolate Cream Pound Cake',
+        category: 'Fresh Bakery, Biscuits & Cakes',
+        basePriceBDT: 440,
+        rating: 4.9,
+        reviews: 192,
+        popular: false,
+        isGiftBox: false,
+        shortDesc: 'Moist, rich butter pound cake with swirled vanilla and dark cocoa cream finish.',
+        image: 'https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=800&q=80',
+        ingredients: 'Flour, farm eggs, unsalted butter, cocoa, vanilla bean extract.',
+        shelfLife: '4 days room temp • 7 days refrigerated',
+        storage: 'Wrap well or store in cake box.',
+        nutrition: 'Approx. 355 kcal per 100g'
+      },
+      {
+        id: 19,
+        name: 'Crispy Chicken & Vegetable Puff Patties (4 pcs)',
+        category: 'Fresh Bakery, Biscuits & Cakes',
+        basePriceBDT: 360,
+        rating: 4.8,
+        reviews: 215,
+        popular: false,
+        isGiftBox: false,
+        shortDesc: 'Golden laminated puff pastry patties filled with spiced shredded chicken and garden veggies.',
+        image: 'https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=800&q=80',
+        ingredients: 'Laminated puff pastry, seasoned chicken, peas, carrots, herbs.',
+        shelfLife: 'Same-day best • 2 days refrigerated',
+        storage: 'Warm briefly in oven or air-fryer before serving.',
+        nutrition: 'Approx. 260 kcal per patty'
+      },
+      {
+        id: 20,
+        name: 'Assorted Festival Mishti Gift Box (2kg Combo)',
+        category: 'Sandesh & Dry Mishti',
+        basePriceBDT: 1850,
+        rating: 5.0,
+        reviews: 388,
+        popular: true,
+        isGiftBox: true,
+        shortDesc: 'Grand festive box combining Chom Chom, Kalojam, Roshogolla & Shondesh in luxury packaging.',
+        image: 'https://images.unsplash.com/photo-1606313564200-e75d5e30476c?auto=format&fit=crop&w=800&q=80',
+        ingredients: 'Assorted chhana sweets, mawa kalojam, shondesh, festive ribbon box.',
+        shelfLife: '4 days at room temp • 8 days refrigerated',
+        storage: 'Refrigerate creamy sweets; keep dry sweets sealed.',
+        nutrition: 'Assorted luxury festival selection'
+      },
+      {
+        id: 21,
+        name: 'Royal Wedding & Eid Mishti + Doyee Hamper',
+        category: 'Creamy & Milk Delicacies',
+        basePriceBDT: 2250,
+        rating: 5.0,
+        reviews: 164,
+        popular: false,
+        isGiftBox: true,
+        shortDesc: 'Premium celebration hamper with Bogura Mishti Doyee, Rashomalayee, Kalojam & greeting card.',
+        image: 'https://images.unsplash.com/photo-1563729784474-d77dbb933a9e?auto=format&fit=crop&w=800&q=80',
+        ingredients: 'Matka doyee, rashomalayee, shahi kalojam, gift ribbon & card.',
+        shelfLife: '3–4 days refrigerated',
+        storage: 'Keep chilled until serving.',
+        nutrition: 'Celebration dairy & mishti assortment'
+      }
+    ];
+
+    const FAQS = [
+      {
+        q: 'Are all sweets made fresh daily with pure milk?',
+        a: 'Yes! Every batch of chhana, rasmalai, kalojam, and bakery goods is prepared fresh every morning using pure cow milk and traditional recipes.'
+      },
+      {
+        q: 'How does the weight selector (500g / 1kg / 2kg) work?',
+        a: 'Each product card lets you choose your preferred weight before adding to your basket, automatically calculating the exact price in BDT (৳) or USD ($).'
+      },
+      {
+        q: 'Can I add a festive gift box & greeting card to my order?',
+        a: 'Yes! On the Add to Cart page, toggle "Add Festive Gift Box & Greeting Card (+৳50)" to dress up your order for Eid, weddings, or family visits.'
+      },
+      {
+        q: 'How can I track my order after checkout?',
+        a: 'Once you place an order, you receive a unique Order ID (like #BSB-2026-4821) with a visual status tracker and a printable receipt.'
+      }
+    ];
+
+    // =========================================================================
+    // 2. PERSISTENT STATE & LOCALSTORAGE HELPERS
+    // =========================================================================
+    const STORAGE_KEY = 'best_sweet_bekaree_state_v1';
+    const USD_RATE = 120; // 1 USD = 120 BDT display conversion
+
+    const defaultState = {
+      view: 'home',
+      currency: 'BDT', // 'BDT' default, 'USD' optional
+      cart: [
+        { key: '1-500g', productId: 1, weight: '500g', qty: 1 },
+        { key: '11-500g', productId: 11, weight: '500g', qty: 1 }
+      ],
+      giftBoxAddon: false,
+      promoCode: '',
+      orders: [],
+      lastOrder: null,
+      filters: {
+        search: '',
+        category: 'All',
+        maxPriceBDT: 3000,
+        sort: 'popular'
+      },
+      openFaq: 0
+    };
+
+    function loadState() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (!raw) return structuredClone(defaultState);
+        const parsed = JSON.parse(raw);
+        return {
+          ...structuredClone(defaultState),
+          ...parsed,
+          filters: { ...defaultState.filters, ...(parsed.filters || {}) }
+        };
+      } catch (err) {
+        return structuredClone(defaultState);
+      }
+    }
+
+    let state = loadState();
+
+    function saveState() {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+      } catch (err) {
+        // Ignore storage quota errors
+      }
+    }
+
+    function formatMoney(bdtAmount) {
+      const num = Number(bdtAmount) || 0;
+      if (state.currency === 'USD') {
+        const usd = num / USD_RATE;
+        return '$' + usd.toFixed(2);
+      }
+      return '৳' + Math.round(num).toLocaleString('en-BD');
+    }
+
+    // Guaranteed SVG Fallback for Product / Banner Imagery
+    function applySvgFallback(imgEl, titleText, subText) {
+      if (!imgEl || imgEl.dataset.fallbackApplied) return;
+      imgEl.dataset.fallbackApplied = 'true';
+      const safeTitle = String(titleText || 'Best Sweet & Bekaree').slice(0, 28).replace(/[<>&"]/g, '');
+      const safeSub = String(subText || 'Fresh Artisanal Mishti').slice(0, 26).replace(/[<>&"]/g, '');
+      const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500">
+        <defs>
+          <linearGradient id="bgSweet" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0%" stop-color="#FAF3E8"/>
+            <stop offset="55%" stop-color="#FDE68A"/>
+            <stop offset="100%" stop-color="#F59E0B"/>
+          </linearGradient>
+        </defs>
+        <rect width="800" height="500" fill="url(#bgSweet)"/>
+        <circle cx="400" cy="185" r="68" fill="#8B1E24" opacity="0.12"/>
+        <path d="M400 132 L416 172 L460 176 L426 204 L436 248 L400 224 L364 248 L374 204 L340 176 L384 172 Z" fill="#8B1E24"/>
+        <text x="400" y="305" text-anchor="middle" font-family="Georgia, serif" font-weight="bold" font-size="30" fill="#2C1810">${safeTitle}</text>
+        <text x="400" y="344" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#5C4033">${safeSub}</text>
+      </svg>`;
+      imgEl.src = 'data:image/svg+xml;charset=UTF-8,' + encodeURIComponent(svg);
+    }
+
+    function showToast(message, type = 'success') {
+      const stack = document.getElementById('toastStack');
+      if (!stack) return;
+      const toast = document.createElement('div');
+      const borderClass = type === 'info' ? 'border-sweet-saffron' : 'border-sweet-pistachio';
+      const badgeBg = type === 'info' ? 'bg-sweet-saffron' : 'bg-sweet-pistachio';
+      toast.className = `pointer-events-auto flex items-center gap-2.5 px-4 py-3 rounded-2xl bg-sweet-ivory border-l-4 ${borderClass} border border-sweet-border shadow-xl text-xs sm:text-sm font-semibold text-sweet-espresso transition-all duration-300`;
+      toast.innerHTML = `
+        <span class="w-5 h-5 rounded-full ${badgeBg} text-white flex items-center justify-center text-xs shrink-0">✓</span>
+        <span>${message}</span>
+      `;
+      stack.appendChild(toast);
+      setTimeout(() => {
+        toast.style.opacity = '0';
+        toast.style.transform = 'translateY(8px)';
+        setTimeout(() => toast.remove(), 300);
+      }, 2800);
+    }
+
+    // =========================================================================
+    // 3. NAVIGATION, CURRENCY, SEARCH & DRAWER CONTROLS
+    // =========================================================================
+    function navigateTo(viewName) {
+      state.view = viewName;
+      saveState();
+      updateNavActiveStyles();
+      renderView();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function selectCategoryAndGo(categoryName) {
+      state.filters.category = categoryName;
+      state.view = 'products';
+      saveState();
+      updateNavActiveStyles();
+      renderView();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function updateNavActiveStyles() {
+      document.querySelectorAll('.nav-pill').forEach(btn => {
+        const isCurrent = btn.dataset.nav === state.view;
+        if (isCurrent) {
+          btn.classList.add('bg-sweet-maroon', 'text-amber-50', 'shadow-2xs');
+          btn.classList.remove('text-sweet-espresso', 'hover:bg-white/70');
+        } else {
+          btn.classList.remove('bg-sweet-maroon', 'text-amber-50', 'shadow-2xs');
+          btn.classList.add('text-sweet-espresso', 'hover:bg-white/70');
+        }
+      });
+    }
+
+    function toggleCurrency() {
+      state.currency = state.currency === 'BDT' ? 'USD' : 'BDT';
+      saveState();
+      document.getElementById('currencySymbolBadge').textContent = state.currency === 'BDT' ? '৳ BDT' : '$ USD';
+      updateCartUI();
+      renderView();
+      showToast(`Currency switched to ${state.currency === 'BDT' ? 'Bangladeshi Taka (৳)' : 'US Dollar ($)'}`, 'info');
+    }
+
+    function handleHeaderSearch(e) {
+      e.preventDefault();
+      const q = (document.getElementById('headerSearchInput')?.value || '').trim();
+      state.filters.search = q;
+      state.filters.category = 'All';
+      state.view = 'products';
+      saveState();
+      updateNavActiveStyles();
+      renderView();
+    }
+
+    function handleMobileSearch(e) {
+      e.preventDefault();
+      const q = (document.getElementById('mobileSearchInput')?.value || '').trim();
+      state.filters.search = q;
+      state.filters.category = 'All';
+      toggleMobileDrawer(false);
+      navigateTo('products');
+    }
+
+    function toggleCartDrawer(open) {
+      const overlay = document.getElementById('cartDrawerOverlay');
+      const panel = document.getElementById('cartDrawerPanel');
+      if (open) {
+        updateCartUI();
+        overlay.classList.remove('hidden');
+        requestAnimationFrame(() => {
+          overlay.classList.remove('opacity-0');
+          panel.classList.remove('translate-x-full');
+        });
+      } else {
+        overlay.classList.add('opacity-0');
+        panel.classList.add('translate-x-full');
+        setTimeout(() => overlay.classList.add('hidden'), 300);
+      }
+    }
+
+    function toggleMobileDrawer(open) {
+      const overlay = document.getElementById('mobileDrawerOverlay');
+      const panel = document.getElementById('mobileDrawerPanel');
+      if (open) {
+        overlay.classList.remove('hidden');
+        requestAnimationFrame(() => panel.classList.remove('-translate-x-full'));
+      } else {
+        panel.classList.add('-translate-x-full');
+        setTimeout(() => overlay.classList.add('hidden'), 300);
+      }
+    }
+
+    // =========================================================================
+    // 4. CART & PRICING CALCULATIONS (WEIGHTS, GIFT ADDON, PROMO SWEET10)
+    // =========================================================================
+    const selectedCardWeights = {}; // productId -> '500g' | '1kg' | '2kg'
+
+    function getWeightMultiplier(weightLabel) {
+      const found = WEIGHT_OPTIONS.find(w => w.label === weightLabel);
+      return found ? found.mult : 1.0;
+    }
+
+    function setCardWeight(productId, weightLabel) {
+      selectedCardWeights[productId] = weightLabel;
+      renderView();
+    }
+
+    function addProductToCart(productId, weightLabel = null, openDrawer = false) {
+      const prod = PRODUCTS.find(p => p.id === productId);
+      if (!prod) return;
+      const chosenWeight = weightLabel || selectedCardWeights[productId] || '500g';
+      const key = `${productId}-${chosenWeight}`;
+
+      const existing = state.cart.find(item => item.key === key);
+      if (existing) {
+        existing.qty += 1;
+      } else {
+        state.cart.push({
+          key,
+          productId,
+          weight: chosenWeight,
+          qty: 1
+        });
+      }
+
+      saveState();
+      updateCartUI();
+      if (state.view === 'cart' || state.view === 'order') {
+        renderView();
+      }
+      showToast(`Added ${prod.name} (${chosenWeight}) to basket!`);
+      if (openDrawer) toggleCartDrawer(true);
+    }
+
+    function changeCartQty(key, delta) {
+      const idx = state.cart.findIndex(i => i.key === key);
+      if (idx === -1) return;
+      state.cart[idx].qty += delta;
+      if (state.cart[idx].qty <= 0) {
+        state.cart.splice(idx, 1);
+      }
+      saveState();
+      updateCartUI();
+      if (state.view === 'cart' || state.view === 'order') renderView();
+    }
+
+    function removeCartItem(key) {
+      state.cart = state.cart.filter(i => i.key !== key);
+      saveState();
+      updateCartUI();
+      if (state.view === 'cart' || state.view === 'order') renderView();
+      showToast('Item removed from basket', 'info');
+    }
+
+    function toggleGiftBoxAddon(checked) {
+      state.giftBoxAddon = Boolean(checked);
+      saveState();
+      if (state.view === 'cart' || state.view === 'order') renderView();
+    }
+
+    function applyPromo(codeStr) {
+      const cleaned = (codeStr || '').trim().toUpperCase();
+      if (cleaned === 'SWEET10') {
+        state.promoCode = 'SWEET10';
+        saveState();
+        showToast('Promo code SWEET10 applied! 10% discount active.');
+      } else if (!cleaned) {
+        state.promoCode = '';
+        saveState();
+      } else {
+        showToast('Try code SWEET10 for 10% off your sweet order!', 'info');
+      }
+      if (state.view === 'cart' || state.view === 'order') renderView();
+    }
+
+    function computeCartTotals() {
+      let itemCount = 0;
+      let subtotalBDT = 0;
+
+      const items = state.cart.map(entry => {
+        const prod = PRODUCTS.find(p => p.id === entry.productId);
+        if (!prod) return null;
+        const unitBDT = prod.basePriceBDT * getWeightMultiplier(entry.weight);
+        const lineBDT = unitBDT * entry.qty;
+        itemCount += entry.qty;
+        subtotalBDT += lineBDT;
+        return {
+          ...entry,
+          prod,
+          unitBDT,
+          lineBDT
+        };
+      }).filter(Boolean);
+
+      const giftAddonBDT = (items.length > 0 && state.giftBoxAddon) ? 50 : 0;
+      const discountBDT = state.promoCode === 'SWEET10' ? subtotalBDT * 0.10 : 0;
+      const deliveryBDT = items.length > 0 ? 60 : 0;
+      const totalBDT = Math.max(0, subtotalBDT + giftAddonBDT + deliveryBDT - discountBDT);
+
+      return {
+        items,
+        itemCount,
+        subtotalBDT,
+        giftAddonBDT,
+        discountBDT,
+        deliveryBDT,
+        totalBDT
+      };
+    }
+
+    function updateCartUI() {
+      const { items, itemCount, subtotalBDT } = computeCartTotals();
+      const badge = document.getElementById('headerCartCount');
+      const drawerBadge = document.getElementById('drawerItemBadge');
+      const drawerSub = document.getElementById('drawerSubtotalText');
+      const drawerList = document.getElementById('drawerCartList');
+
+      if (badge) badge.textContent = itemCount;
+      if (drawerBadge) drawerBadge.textContent = itemCount;
+      if (drawerSub) drawerSub.textContent = formatMoney(subtotalBDT);
+
+      if (!drawerList) return;
+      if (items.length === 0) {
+        drawerList.innerHTML = `
+          <div class="h-full flex flex-col items-center justify-center text-center py-12 px-4">
+            <div class="w-16 h-16 rounded-3xl bg-sweet-almond border border-sweet-border flex items-center justify-center text-sweet-maroon mb-4">
+              <svg class="w-8 h-8" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"/></svg>
+            </div>
+            <h4 class="font-serif font-bold text-lg text-sweet-espresso">Your Basket is Empty</h4>
+            <p class="text-xs text-sweet-cocoa mt-1 mb-5">Pick fresh Chom Chom, Rashomalayee, Bogura Doyee, or bakery treats.</p>
+            <button onclick="toggleCartDrawer(false); navigateTo('products')" class="px-5 py-2.5 rounded-full saffron-btn text-white text-xs font-bold">
+              Browse 20+ Sweets
+            </button>
+          </div>
+        `;
+        return;
+      }
+
+      drawerList.innerHTML = items.map(it => `
+        <div class="flex gap-3 p-3 rounded-2xl bg-sweet-almond border border-sweet-border">
+          <img src="${it.prod.image}" alt="${it.prod.name}" onerror="applySvgFallback(this, '${it.prod.name.replace(/'/g, '')}', '${it.weight}')" class="w-16 h-16 rounded-xl object-cover shrink-0" />
+          <div class="flex-1 min-w-0">
+            <h5 class="font-serif font-bold text-sm text-sweet-espresso truncate">${it.prod.name}</h5>
+            <span class="inline-block text-[11px] font-bold px-2 py-0.5 rounded-full bg-sweet-maroon/10 text-sweet-maroon mt-0.5">${it.weight}</span>
+            <div class="flex items-center justify-between mt-2">
+              <span class="font-bold text-xs sm:text-sm text-sweet-maroon">${formatMoney(it.lineBDT)}</span>
+              <div class="flex items-center gap-1.5 bg-white rounded-full px-2 py-0.5 border border-sweet-border">
+                <button onclick="changeCartQty('${it.key}', -1)" class="w-5 h-5 font-bold text-xs hover:text-sweet-maroon">-</button>
+                <span class="text-xs font-bold px-1">${it.qty}</span>
+                <button onclick="changeCartQty('${it.key}', 1)" class="w-5 h-5 font-bold text-xs hover:text-sweet-maroon">+</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    // =========================================================================
+    // 5. PRODUCT DETAILS MODAL (INGREDIENTS, SHELF LIFE, STORAGE, NUTRITION)
+    // =========================================================================
+    let modalWeight = '500g';
+
+    function openProductModal(productId) {
+      const prod = PRODUCTS.find(p => p.id === productId);
+      if (!prod) return;
+      modalWeight = selectedCardWeights[productId] || '500g';
+
+      const backdrop = document.getElementById('productModalBackdrop');
+      const card = document.getElementById('productModalCard');
+
+      const paintModal = () => {
+        const priceBDT = prod.basePriceBDT * getWeightMultiplier(modalWeight);
+        card.innerHTML = `
+          <div class="relative h-60 w-full overflow-hidden">
+            <img src="${prod.image}" alt="${prod.name}" onerror="applySvgFallback(this, '${prod.name.replace(/'/g, '')}', '${prod.category}')" class="w-full h-full object-cover" />
+            <div class="absolute inset-0 bg-gradient-to-t from-black/75 via-black/20 to-transparent"></div>
+            <button onclick="closeProductModal()" aria-label="Close Modal" class="absolute top-4 right-4 w-10 h-10 rounded-full bg-black/50 text-white flex items-center justify-center hover:bg-black/75">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+            </button>
+            <div class="absolute bottom-4 left-6 right-6 text-white">
+              <span class="inline-block px-3 py-1 rounded-full text-[11px] font-bold bg-sweet-gold text-sweet-espresso mb-1.5">${prod.category}</span>
+              <h3 class="font-serif font-extrabold text-xl sm:text-2xl leading-snug">${prod.name}</h3>
+            </div>
+          </div>
+
+          <div class="p-6 sm:p-7 space-y-5">
+            <div class="flex flex-wrap items-center justify-between gap-3 pb-4 border-b border-sweet-border">
+              <div class="flex items-center gap-3 text-xs sm:text-sm">
+                <span class="px-2.5 py-1 rounded-full bg-sweet-pistachio/15 text-sweet-pistachio font-bold">● Freshly Made Today</span>
+                <span class="font-bold text-amber-600">★ ${prod.rating.toFixed(1)} <span class="text-sweet-cocoa font-normal">(${prod.reviews})</span></span>
+              </div>
+              <div class="font-serif font-extrabold text-2xl text-sweet-maroon">${formatMoney(priceBDT)}</div>
+            </div>
+
+            <p class="text-sm text-sweet-cocoa leading-relaxed">${prod.shortDesc}</p>
+
+            <!-- Weight Chips in Modal -->
+            <div>
+              <span class="block text-xs font-bold uppercase tracking-wider text-sweet-cocoa mb-2">Choose Pack Weight</span>
+              <div class="flex flex-wrap gap-2">
+                ${WEIGHT_OPTIONS.map(w => `
+                  <button type="button" onclick="setModalWeight(${prod.id}, '${w.label}')" class="weight-chip px-4 py-2 rounded-full text-xs font-bold border border-sweet-border ${modalWeight === w.label ? 'active' : 'bg-sweet-almond text-sweet-espresso'}">
+                    ${w.label} (${formatMoney(prod.basePriceBDT * w.mult)})
+                  </button>
+                `).join('')}
+              </div>
+            </div>
+
+            <!-- Ingredients, Shelf Life, Storage & Nutrition -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs bg-sweet-almond p-4 rounded-2xl border border-sweet-border">
+              <div>
+                <strong class="text-sweet-maroon block uppercase tracking-wider text-[10px] mb-0.5">Key Ingredients</strong>
+                <span class="text-sweet-espresso leading-relaxed">${prod.ingredients}</span>
+              </div>
+              <div>
+                <strong class="text-sweet-maroon block uppercase tracking-wider text-[10px] mb-0.5">Shelf Life</strong>
+                <span class="text-sweet-espresso leading-relaxed">${prod.shelfLife}</span>
+              </div>
+              <div>
+                <strong class="text-sweet-maroon block uppercase tracking-wider text-[10px] mb-0.5">Storage Instructions</strong>
+                <span class="text-sweet-espresso leading-relaxed">${prod.storage}</span>
+              </div>
+              <div>
+                <strong class="text-sweet-maroon block uppercase tracking-wider text-[10px] mb-0.5">Nutritional Info</strong>
+                <span class="text-sweet-espresso leading-relaxed">${prod.nutrition}</span>
+              </div>
+            </div>
+
+            <div class="flex flex-col sm:flex-row gap-3 pt-1">
+              <button onclick="addProductToCart(${prod.id}, '${modalWeight}', false); closeProductModal();" class="flex-1 py-3 px-5 rounded-full maroon-btn text-white font-bold text-sm">
+                Add ${modalWeight} to Basket
+              </button>
+              <button onclick="addProductToCart(${prod.id}, '${modalWeight}', false); closeProductModal(); navigateTo('order');" class="flex-1 py-3 px-5 rounded-full saffron-btn text-white font-bold text-sm">
+                Order Fresh Now (${formatMoney(priceBDT)})
+              </button>
+            </div>
+          </div>
+        `;
+      };
+
+      window.setModalWeight = (id, wLabel) => {
+        modalWeight = wLabel;
+        paintModal();
+      };
+
+      paintModal();
+      backdrop.classList.remove('hidden');
+      backdrop.classList.add('flex');
+    }
+
+    function closeProductModal() {
+      const backdrop = document.getElementById('productModalBackdrop');
+      backdrop.classList.add('hidden');
+      backdrop.classList.remove('flex');
+    }
+
+    // =========================================================================
+    // 6. REUSABLE PRODUCT CARD WITH WEIGHT SELECTOR CHIPS
+    // =========================================================================
+    function renderProductCard(prod) {
+      const activeW = selectedCardWeights[prod.id] || '500g';
+      const activePriceBDT = prod.basePriceBDT * getWeightMultiplier(activeW);
+
+      return `
+        <article class="boutique-card group overflow-hidden flex flex-col justify-between">
+          <div>
+            <!-- Product Photo & Badges -->
+            <div class="relative h-48 w-full overflow-hidden bg-amber-100/60 cursor-pointer" onclick="openProductModal(${prod.id})">
+              <img src="${prod.image}" alt="${prod.name}" loading="lazy" onerror="applySvgFallback(this, '${prod.name.replace(/'/g, '')}', '${prod.category}')" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+              <div class="absolute inset-0 bg-gradient-to-t from-black/55 via-transparent to-transparent"></div>
+
+              <span class="absolute top-3 left-3 px-2.5 py-1 rounded-full text-[10px] font-bold bg-sweet-ivory/95 text-sweet-espresso shadow-2xs">
+                ${prod.category.split(' ')[0]} ${prod.category.split(' ')[1] || ''}
+              </span>
+
+              <span class="absolute top-3 right-3 px-2.5 py-1 rounded-full text-[10px] font-bold bg-sweet-pistachio text-white shadow-2xs">
+                Fresh Today
+              </span>
+
+              <div class="absolute bottom-2.5 left-3 right-3 flex items-center justify-between text-white text-xs font-semibold">
+                <span class="bg-black/45 backdrop-blur-2xs px-2.5 py-0.5 rounded-full text-amber-300">★ ${prod.rating.toFixed(1)} (${prod.reviews})</span>
+                ${prod.isGiftBox ? '<span class="bg-sweet-saffron text-white px-2.5 py-0.5 rounded-full text-[10px] font-bold">🎁 Gift Ready</span>' : ''}
+              </div>
+            </div>
+
+            <!-- Card Body -->
+            <div class="p-4 sm:p-5 space-y-2.5">
+              <h3 onclick="openProductModal(${prod.id})" class="font-serif font-bold text-base sm:text-lg text-sweet-espresso group-hover:text-sweet-maroon transition-colors cursor-pointer line-clamp-1">
+                ${prod.name}
+              </h3>
+              <p class="text-xs text-sweet-cocoa line-clamp-2 leading-relaxed">
+                ${prod.shortDesc}
+              </p>
+
+              <!-- Weight Selector Chips (500g / 1kg / 2kg) -->
+              <div class="pt-1">
+                <div class="flex items-center gap-1.5">
+                  ${WEIGHT_OPTIONS.map(w => `
+                    <button type="button" onclick="setCardWeight(${prod.id}, '${w.label}')" class="weight-chip flex-1 py-1.5 rounded-full text-[11px] font-bold border border-sweet-border ${activeW === w.label ? 'active' : 'bg-white text-sweet-espresso hover:border-sweet-saffron'}">
+                      ${w.label}
+                    </button>
+                  `).join('')}
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Price & Actions -->
+          <div class="px-4 sm:px-5 pb-4 sm:pb-5 pt-2 border-t border-sweet-border/80 space-y-3">
+            <div class="flex items-baseline justify-between">
+              <div>
+                <span class="text-[10px] uppercase tracking-wider text-sweet-cocoa block">${activeW} Price</span>
+                <span class="font-display font-extrabold text-xl text-sweet-maroon">${formatMoney(activePriceBDT)}</span>
+              </div>
+              <button onclick="openProductModal(${prod.id})" class="text-xs font-bold text-sweet-saffron hover:underline">
+                View Details
+              </button>
+            </div>
+
+            <button onclick="addProductToCart(${prod.id}, '${activeW}', false)" class="w-full py-2.5 px-4 rounded-full saffron-btn text-white text-xs font-bold flex items-center justify-center gap-1.5 cursor-pointer">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 4v16m8-8H4"/></svg>
+              <span>Add to Cart (${activeW})</span>
+            </button>
+          </div>
+        </article>
+      `;
+    }
+
+    // =========================================================================
+    // 7. CORE PAGE VIEWS (HOME, CATEGORIES, PRODUCTS, GIFTS, CART, ORDER, CONTACT)
+    // =========================================================================
+
+    // --- HOME VIEW ---
+    function renderHomeView() {
+      const signaturePicks = PRODUCTS.filter(p => p.popular).slice(0, 6);
+      const cravingChips = ['Chom Chom', 'Rashomalayee', 'Kalozam', 'Bogura Doyee', 'Kachagolla', 'Bakery Cakes'];
+
+      return `
+        <!-- Hero Section -->
+        <section class="relative overflow-hidden pt-8 pb-14 sm:pt-12 sm:pb-20 px-4 sm:px-6 lg:px-8">
+          <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
+            <!-- Left Hero Copy & Quick Craving Finder -->
+            <div class="lg:col-span-7 space-y-6">
+              <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-sweet-almond border border-sweet-border text-xs font-bold text-sweet-maroon">
+                <span>✦</span>
+                <span>Porabari &amp; Bogura Heritage Recipes • Same-Day Delivery</span>
+              </div>
+
+              <h1 class="font-serif font-extrabold text-3xl sm:text-5xl lg:text-[3.35rem] leading-[1.12] text-sweet-espresso">
+                Pure Tradition in Every Bite — <span class="text-sweet-maroon">Best Sweet</span> <span class="text-sweet-saffron">&amp; Bekaree</span>
+              </h1>
+
+              <p class="text-sm sm:text-base text-sweet-cocoa leading-relaxed max-w-2xl">
+                Handcrafted with 100% pure cow milk chhana, aromatic cardamom &amp; Khejur gur, earthen-pot doyee, and daily oven-fresh bakery treats made every morning.
+              </p>
+
+              <!-- Quick Craving Finder Search Bar -->
+              <form onsubmit="handleCravingSearch(event)" class="flex items-center bg-sweet-almond border border-sweet-border rounded-full p-1.5 sm:p-2 shadow-sm focus-within:border-sweet-saffron max-w-xl">
+                <svg class="w-5 h-5 text-sweet-maroon ml-3 mr-2 shrink-0" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+                <input id="cravingSearchInput" type="text" value="${state.filters.search.replace(/"/g, '&quot;')}" placeholder="Quick Craving Finder: Chom Chom, Doyee, Shondesh, Cake..." class="flex-1 bg-transparent text-xs sm:text-sm px-2 py-1.5 focus:outline-none text-sweet-espresso placeholder:text-sweet-cocoa/70" />
+                <button type="submit" class="px-5 py-2.5 rounded-full maroon-btn text-white text-xs sm:text-sm font-bold shrink-0">
+                  Find Sweet
+                </button>
+              </form>
+
+              <!-- Quick Suggestion Chips -->
+              <div class="flex flex-wrap items-center gap-2">
+                <span class="text-xs font-semibold text-sweet-cocoa mr-1">Popular Cravings:</span>
+                ${cravingChips.map(chip => `
+                  <button type="button" onclick="applyCravingChip('${chip}')" class="px-3.5 py-1.5 rounded-full text-xs font-semibold bg-sweet-almond border border-sweet-border hover:border-sweet-saffron hover:bg-amber-100/60 transition-colors">
+                    ${chip}
+                  </button>
+                `).join('')}
+              </div>
+            </div>
+
+            <!-- Right Hero Platter Showcase Collage -->
+            <div class="lg:col-span-5">
+              <div class="relative rounded-3xl overflow-hidden border-2 border-sweet-border shadow-xl bg-sweet-almond">
+                <img src="https://images.unsplash.com/photo-1666190092159-e30cf0bf6c22?auto=format&fit=crop&w=1000&q=80" alt="Assorted Bengali Traditional Sweets Platter" onerror="applySvgFallback(this, 'Best Sweet & Bekaree', 'Assorted Bengali Mishti Platter')" class="w-full h-72 sm:h-96 object-cover" />
+                <div class="absolute inset-0 bg-gradient-to-t from-[#2C1810]/85 via-[#2C1810]/20 to-transparent"></div>
+                <div class="absolute bottom-5 left-5 right-5 text-white flex items-end justify-between gap-4">
+                  <div>
+                    <span class="px-3 py-1 rounded-full text-[11px] font-bold bg-sweet-saffron text-white">Royal Mishti Platter</span>
+                    <h2 class="font-serif font-bold text-xl sm:text-2xl mt-1.5">Chom Chom, Kalojam &amp; Malai</h2>
+                  </div>
+                  <button onclick="navigateTo('products')" class="px-4 py-2 rounded-full bg-white text-sweet-maroon text-xs font-extrabold shrink-0 hover:bg-amber-100 transition-colors">
+                    Shop All →
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Trust & Quality Strip -->
+          <div class="max-w-7xl mx-auto mt-10 pt-4">
+            <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4">
+              <div class="p-4 rounded-2xl bg-sweet-almond border border-sweet-border flex items-center gap-3">
+                <span class="w-9 h-9 rounded-xl bg-sweet-maroon/10 text-sweet-maroon flex items-center justify-center font-bold shrink-0">🥛</span>
+                <div>
+                  <div class="font-bold text-xs sm:text-sm text-sweet-espresso">100% Pure Milk &amp; Ghee</div>
+                  <div class="text-[11px] text-sweet-cocoa">Zero artificial milk powder</div>
+                </div>
+              </div>
+              <div class="p-4 rounded-2xl bg-sweet-almond border border-sweet-border flex items-center gap-3">
+                <span class="w-9 h-9 rounded-xl bg-sweet-pistachio/15 text-sweet-pistachio flex items-center justify-center font-bold shrink-0">☀️</span>
+                <div>
+                  <div class="font-bold text-xs sm:text-sm text-sweet-espresso">Made Fresh Every Morning</div>
+                  <div class="text-[11px] text-sweet-cocoa">Daily morning sweet &amp; bake batch</div>
+                </div>
+              </div>
+              <div class="p-4 rounded-2xl bg-sweet-almond border border-sweet-border flex items-center gap-3">
+                <span class="w-9 h-9 rounded-xl bg-sweet-saffron/15 text-sweet-saffron flex items-center justify-center font-bold shrink-0">🎁</span>
+                <div>
+                  <div class="font-bold text-xs sm:text-sm text-sweet-espresso">Hygienic Gift Packaging</div>
+                  <div class="text-[11px] text-sweet-cocoa">Food-safe &amp; festive boxes</div>
+                </div>
+              </div>
+              <div class="p-4 rounded-2xl bg-sweet-almond border border-sweet-border flex items-center gap-3">
+                <span class="w-9 h-9 rounded-xl bg-sweet-maroon/10 text-sweet-maroon flex items-center justify-center font-bold shrink-0">🚚</span>
+                <div>
+                  <div class="font-bold text-xs sm:text-sm text-sweet-espresso">Fast Home Delivery</div>
+                  <div class="text-[11px] text-sweet-cocoa">Careful doorstep delivery</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- 5 Core Categories Preview -->
+        <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
+          <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-3 mb-7">
+            <div>
+              <span class="text-xs font-bold uppercase tracking-wider text-sweet-saffron">Curated Departments</span>
+              <h2 class="font-serif font-extrabold text-2xl sm:text-3xl text-sweet-espresso mt-0.5">Shop by Sweet &amp; Bakery Category</h2>
+            </div>
+            <button onclick="navigateTo('categories')" class="self-start sm:self-auto px-4 py-2 rounded-full text-xs font-bold bg-sweet-almond border border-sweet-border hover:border-sweet-maroon transition-colors">
+              All 5 Categories →
+            </button>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4">
+            ${CATEGORIES.map(cat => `
+              <div onclick="selectCategoryAndGo('${cat.id}')" class="boutique-card group cursor-pointer overflow-hidden flex flex-col justify-between">
+                <div>
+                  <div class="relative h-32 w-full overflow-hidden">
+                    <img src="${cat.image}" alt="${cat.id}" loading="lazy" onerror="applySvgFallback(this, '${cat.short}', '${cat.id}')" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent"></div>
+                    <span class="absolute bottom-2.5 left-3 px-2.5 py-0.5 rounded-full text-[10px] font-bold bg-sweet-ivory text-sweet-maroon">${cat.count} Items</span>
+                  </div>
+                  <div class="p-4">
+                    <h3 class="font-serif font-bold text-base text-sweet-espresso group-hover:text-sweet-maroon transition-colors leading-snug">${cat.short}</h3>
+                    <p class="text-xs text-sweet-cocoa mt-1.5 line-clamp-2">${cat.tagline}</p>
+                  </div>
+                </div>
+                <div class="px-4 pb-3.5 text-xs font-bold text-sweet-saffron">Explore →</div>
+              </div>
+            `).join('')}
+          </div>
+        </section>
+
+        <!-- Signature Bestsellers Grid -->
+        <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
+          <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-3 mb-7">
+            <div>
+              <span class="text-xs font-bold uppercase tracking-wider text-sweet-maroon">Customer Favorites</span>
+              <h2 class="font-serif font-extrabold text-2xl sm:text-3xl text-sweet-espresso mt-0.5">Signature Mishti &amp; Bakery Picks</h2>
+            </div>
+            <button onclick="navigateTo('products')" class="self-start sm:self-auto px-5 py-2.5 rounded-full saffron-btn text-white text-xs sm:text-sm font-bold">
+              View All 21 Products →
+            </button>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+            ${signaturePicks.map(renderProductCard).join('')}
+          </div>
+        </section>
+      `;
+    }
+
+    function handleCravingSearch(e) {
+      e.preventDefault();
+      const val = (document.getElementById('cravingSearchInput')?.value || '').trim();
+      state.filters.search = val;
+      state.filters.category = 'All';
+      navigateTo('products');
+    }
+
+    function applyCravingChip(chipLabel) {
+      if (chipLabel === 'Bakery Cakes') {
+        state.filters.category = 'Fresh Bakery, Biscuits & Cakes';
+        state.filters.search = '';
+      } else {
+        state.filters.category = 'All';
+        state.filters.search = chipLabel === 'Bogura Doyee' ? 'Doyee' : chipLabel;
+      }
+      navigateTo('products');
+    }
+
+    // --- CATEGORIES VIEW (/categories) ---
+    function renderCategoriesView() {
+      return `
+        <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-14">
+          <div class="max-w-2xl mx-auto text-center mb-10">
+            <span class="px-3.5 py-1 rounded-full text-xs font-bold bg-sweet-almond border border-sweet-border text-sweet-maroon">5 Authentic Departments</span>
+            <h1 class="font-serif font-extrabold text-3xl sm:text-4xl lg:text-5xl text-sweet-espresso mt-3">Sweet &amp; Bakery <span class="text-sweet-maroon">Categories</span></h1>
+            <p class="text-sm text-sweet-cocoa mt-2.5">Browse every traditional Bengali mishti family, yogurt pot, and bakery treat.</p>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+            ${CATEGORIES.map(cat => {
+              const matching = PRODUCTS.filter(p => p.category === cat.id);
+              const startingBDT = Math.min(...matching.map(m => m.basePriceBDT));
+              return `
+                <div class="boutique-card group overflow-hidden flex flex-col justify-between">
+                  <div>
+                    <div class="relative h-44 w-full overflow-hidden">
+                      <img src="${cat.image}" alt="${cat.id}" loading="lazy" onerror="applySvgFallback(this, '${cat.short}', '${cat.id}')" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+                      <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-black/20 to-transparent"></div>
+                      <span class="absolute top-3 right-3 px-3 py-1 rounded-full text-xs font-bold bg-sweet-ivory text-sweet-maroon">${cat.count} Products</span>
+                      <div class="absolute bottom-3 left-4 right-4 text-white">
+                        <h2 class="font-serif font-bold text-xl leading-snug">${cat.id}</h2>
+                      </div>
+                    </div>
+                    <div class="p-5 space-y-3">
+                      <p class="text-xs sm:text-sm text-sweet-cocoa leading-relaxed">${cat.tagline}</p>
+                      <ul class="space-y-1.5 pt-2 border-t border-sweet-border text-xs">
+                        ${matching.map(item => `
+                          <li onclick="openProductModal(${item.id})" class="flex items-center justify-between gap-2 cursor-pointer hover:text-sweet-maroon">
+                            <span class="truncate">• ${item.name}</span>
+                            <span class="font-bold text-sweet-maroon shrink-0">${formatMoney(item.basePriceBDT)}</span>
+                          </li>
+                        `).join('')}
+                      </ul>
+                    </div>
+                  </div>
+                  <div class="px-5 pb-5 pt-3 border-t border-sweet-border flex items-center justify-between">
+                    <div>
+                      <span class="text-[10px] uppercase text-sweet-cocoa block">From (500g)</span>
+                      <span class="font-display font-extrabold text-lg text-sweet-espresso">${formatMoney(startingBDT)}</span>
+                    </div>
+                    <button onclick="selectCategoryAndGo('${cat.id}')" class="px-4 py-2 rounded-full saffron-btn text-white text-xs font-bold">
+                      Shop Category →
+                    </button>
+                  </div>
+                </div>
+              `;
+            }).join('')}
+          </div>
+        </section>
+      `;
+    }
+
+    // --- PRODUCTS CATALOG VIEW (/products - 21 ITEMS + FILTERS) ---
+    function getFilteredProducts() {
+      return PRODUCTS.filter(p => {
+        if (state.filters.category !== 'All' && p.category !== state.filters.category) return false;
+        if (p.basePriceBDT > Number(state.filters.maxPriceBDT || 3000)) return false;
+        if (state.filters.search) {
+          const q = state.filters.search.toLowerCase();
+          const hitName = p.name.toLowerCase().includes(q);
+          const hitDesc = p.shortDesc.toLowerCase().includes(q);
+          const hitCat = p.category.toLowerCase().includes(q);
+          if (!hitName && !hitDesc && !hitCat) return false;
+        }
+        return true;
+      }).sort((a, b) => {
+        if (state.filters.sort === 'price-low') return a.basePriceBDT - b.basePriceBDT;
+        if (state.filters.sort === 'price-high') return b.basePriceBDT - a.basePriceBDT;
+        return (b.popular ? 1 : 0) - (a.popular ? 1 : 0) || b.reviews - a.reviews;
+      });
+    }
+
+    function updateFilterState(key, value) {
+      state.filters[key] = value;
+      saveState();
+      renderView();
+    }
+
+    function resetProductFilters() {
+      state.filters = { search: '', category: 'All', maxPriceBDT: 3000, sort: 'popular' };
+      saveState();
+      renderView();
+    }
+
+    function renderProductsView() {
+      const list = getFilteredProducts();
+
+      return `
+        <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-14">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-7">
+            <div>
+              <span class="text-xs font-bold uppercase tracking-wider text-sweet-saffron">Fresh Daily Menu</span>
+              <h1 class="font-serif font-extrabold text-3xl sm:text-4xl text-sweet-espresso mt-1">All Sweets &amp; <span class="text-sweet-maroon">Bakery</span> (${list.length})</h1>
+            </div>
+            <p class="text-xs sm:text-sm text-sweet-cocoa max-w-md">
+              Select 500g, 1kg, or 2kg on any card to update live prices before adding to your basket.
+            </p>
+          </div>
+
+          <!-- Category Filter Pills -->
+          <div class="flex items-center gap-2 overflow-x-auto pb-3 mb-5 no-scrollbar">
+            <button onclick="updateFilterState('category', 'All')" class="px-4 py-2 rounded-full text-xs font-bold shrink-0 transition-all ${state.filters.category === 'All' ? 'bg-sweet-maroon text-amber-50 shadow-xs' : 'bg-sweet-almond border border-sweet-border text-sweet-espresso hover:border-sweet-saffron'}">
+              All Items (${PRODUCTS.length})
+            </button>
+            ${CATEGORIES.map(c => `
+              <button onclick="updateFilterState('category', '${c.id}')" class="px-4 py-2 rounded-full text-xs font-bold shrink-0 transition-all ${state.filters.category === c.id ? 'bg-sweet-maroon text-amber-50 shadow-xs' : 'bg-sweet-almond border border-sweet-border text-sweet-espresso hover:border-sweet-saffron'}">
+                ${c.short} (${c.count})
+              </button>
+            `).join('')}
+          </div>
+
+          <!-- Search, Max Price & Sort Controls -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-12 gap-3 p-4 rounded-2xl bg-sweet-almond border border-sweet-border mb-8">
+            <div class="lg:col-span-5 relative">
+              <input type="text" value="${state.filters.search.replace(/"/g, '&quot;')}" oninput="updateFilterState('search', this.value)" placeholder="Search Chom Chom, Kalojam, Rashomalayee, Doyee, Shondesh..." class="w-full pl-9 pr-4 py-2.5 rounded-full text-xs sm:text-sm bg-sweet-ivory border border-sweet-border focus:outline-none focus:border-sweet-saffron" />
+              <svg class="w-4 h-4 text-sweet-cocoa absolute left-3 top-3" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+            </div>
+
+            <div class="lg:col-span-4 flex flex-col justify-center px-2">
+              <div class="flex items-center justify-between text-xs font-bold text-sweet-espresso mb-1">
+                <span>Max Base Price:</span>
+                <span class="text-sweet-maroon">${formatMoney(state.filters.maxPriceBDT)}</span>
+              </div>
+              <input type="range" min="350" max="3000" step="50" value="${state.filters.maxPriceBDT}" oninput="updateFilterState('maxPriceBDT', Number(this.value))" class="accent-[#8B1E24] cursor-pointer" />
+            </div>
+
+            <div class="lg:col-span-3">
+              <select onchange="updateFilterState('sort', this.value)" class="w-full px-4 py-2.5 rounded-full text-xs sm:text-sm font-semibold bg-sweet-ivory border border-sweet-border focus:outline-none focus:border-sweet-saffron">
+                <option value="popular" ${state.filters.sort === 'popular' ? 'selected' : ''}>Sort: Popularity</option>
+                <option value="price-low" ${state.filters.sort === 'price-low' ? 'selected' : ''}>Price: Low to High</option>
+                <option value="price-high" ${state.filters.sort === 'price-high' ? 'selected' : ''}>Price: High to Low</option>
+              </select>
+            </div>
+          </div>
+
+          ${list.length === 0 ? `
+            <div class="text-center py-14 px-4 rounded-3xl bg-sweet-almond border border-sweet-border">
+              <h3 class="font-serif font-bold text-xl text-sweet-espresso mb-2">No sweets match your filter</h3>
+              <p class="text-xs sm:text-sm text-sweet-cocoa mb-5">Reset your search or increase the maximum price slider.</p>
+              <button onclick="resetProductFilters()" class="px-6 py-2.5 rounded-full saffron-btn text-white text-xs font-bold">
+                Reset Filters
+              </button>
+            </div>
+          ` : `
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+              ${list.map(renderProductCard).join('')}
+            </div>
+          `}
+        </section>
+      `;
+    }
+
+    // --- GIFT BOXES VIEW (/gifts) ---
+    function renderGiftsView() {
+      const giftItems = PRODUCTS.filter(p => p.isGiftBox);
+      return `
+        <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-14 space-y-10">
+          <div class="rounded-3xl bg-sweet-almond border border-sweet-border p-6 sm:p-10 grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
+            <div class="lg:col-span-7 space-y-3">
+              <span class="px-3.5 py-1 rounded-full text-xs font-bold bg-sweet-saffron/15 text-sweet-saffron">Celebrations, Weddings &amp; Eid Hampers</span>
+              <h1 class="font-serif font-extrabold text-3xl sm:text-4xl text-sweet-espresso">Festive Mishti &amp; <span class="text-sweet-maroon">Gift Boxes</span></h1>
+              <p class="text-sm text-sweet-cocoa leading-relaxed">
+                Send love and tradition with our curated festival sweet hampers, or add a Gift Box &amp; Greeting Card (+৳50) to any cart order.
+              </p>
+            </div>
+            <div class="lg:col-span-5">
+              <img src="https://images.unsplash.com/photo-1606313564200-e75d5e30476c?auto=format&fit=crop&w=900&q=80" alt="Festive Sweet Gift Boxes" onerror="applySvgFallback(this, 'Festive Gift Boxes', 'Best Sweet & Bekaree')" class="w-full h-52 object-cover rounded-2xl border border-sweet-border" />
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+            ${giftItems.map(renderProductCard).join('')}
+          </div>
+        </section>
+      `;
+    }
+
+    // --- ADD TO CART PAGE (/cart) ---
+    function renderCartPageView() {
+      const { items, itemCount, subtotalBDT, giftAddonBDT, discountBDT, deliveryBDT, totalBDT } = computeCartTotals();
+
+      return `
+        <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-14">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-8">
+            <div>
+              <span class="text-xs font-bold uppercase tracking-wider text-sweet-saffron">Review Your Basket</span>
+              <h1 class="font-serif font-extrabold text-3xl sm:text-4xl text-sweet-espresso mt-0.5">Add to Cart <span class="text-sweet-maroon">Summary</span> (${itemCount})</h1>
+            </div>
+            <button onclick="navigateTo('products')" class="self-start sm:self-auto px-4 py-2 rounded-full text-xs font-bold bg-sweet-almond border border-sweet-border hover:border-sweet-maroon">
+              ← Add More Sweets
+            </button>
+          </div>
+
+          ${items.length === 0 ? `
+            <div class="max-w-md mx-auto text-center py-16 px-6 rounded-3xl bg-sweet-almond border border-sweet-border">
+              <h2 class="font-serif font-bold text-2xl text-sweet-espresso mb-2">Your Cart is Empty</h2>
+              <p class="text-xs sm:text-sm text-sweet-cocoa mb-6">Add Chom Chom, Rashomalayee, Bogura Doyee, or bakery items to proceed.</p>
+              <button onclick="navigateTo('products')" class="px-6 py-3 rounded-full saffron-btn text-white text-xs sm:text-sm font-bold">
+                Explore Sweets &amp; Bakery
+              </button>
+            </div>
+          ` : `
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+              <!-- Cart Items -->
+              <div class="lg:col-span-8 space-y-4">
+                ${items.map(it => `
+                  <div class="p-4 sm:p-5 rounded-2xl bg-sweet-almond border border-sweet-border flex flex-col sm:flex-row gap-4 sm:items-center">
+                    <img src="${it.prod.image}" alt="${it.prod.name}" onerror="applySvgFallback(this, '${it.prod.name.replace(/'/g, '')}', '${it.weight}')" class="w-full sm:w-24 h-32 sm:h-24 rounded-xl object-cover shrink-0" />
+                    <div class="flex-1 min-w-0 space-y-2">
+                      <div class="flex items-start justify-between gap-2">
+                        <div>
+                          <span class="text-[11px] font-bold text-sweet-saffron">${it.prod.category}</span>
+                          <h3 class="font-serif font-bold text-lg text-sweet-espresso leading-snug">${it.prod.name}</h3>
+                        </div>
+                        <button onclick="removeCartItem('${it.key}')" aria-label="Remove item" class="p-1.5 rounded-full hover:bg-red-100 text-sweet-cocoa hover:text-red-700 transition-colors">
+                          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 7l-.867 12.142A2 2 0 0116.138 21H7.862a2 2 0 01-1.995-1.858L5 7m5 4v6m4-6v6m1-10V4a1 1 0 00-1-1h-4a1 1 0 00-1 1v3M4 7h16"/></svg>
+                        </button>
+                      </div>
+
+                      <div class="flex flex-wrap items-center justify-between gap-3 pt-1">
+                        <span class="px-3 py-1 rounded-full text-xs font-bold bg-white border border-sweet-border text-sweet-maroon">
+                          Pack: ${it.weight} (${formatMoney(it.unitBDT)} each)
+                        </span>
+
+                        <div class="flex items-center gap-2 bg-white rounded-full px-3 py-1 border border-sweet-border">
+                          <button onclick="changeCartQty('${it.key}', -1)" class="w-6 h-6 font-bold hover:text-sweet-maroon">-</button>
+                          <span class="text-xs font-extrabold px-2">${it.qty}</span>
+                          <button onclick="changeCartQty('${it.key}', 1)" class="w-6 h-6 font-bold hover:text-sweet-maroon">+</button>
+                        </div>
+
+                        <div class="font-display font-extrabold text-lg text-sweet-maroon">
+                          ${formatMoney(it.lineBDT)}
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                `).join('')}
+
+                <!-- Festive Gift Box & Greeting Card Add-On (+৳50) -->
+                <label class="p-4 rounded-2xl bg-sweet-almond border border-sweet-border flex items-center justify-between gap-4 cursor-pointer">
+                  <div class="flex items-center gap-3">
+                    <input type="checkbox" ${state.giftBoxAddon ? 'checked' : ''} onchange="toggleGiftBoxAddon(this.checked)" class="w-4 h-4 accent-[#8B1E24] rounded" />
+                    <div>
+                      <div class="font-bold text-sm text-sweet-espresso">🎁 Add Festive Gift Box &amp; Greeting Card</div>
+                      <div class="text-xs text-sweet-cocoa">Ribbon wrap + printed handwritten-style greeting note</div>
+                    </div>
+                  </div>
+                  <span class="font-bold text-sm text-sweet-maroon shrink-0">+${formatMoney(50)}</span>
+                </label>
+              </div>
+
+              <!-- Promo & Totals Panel -->
+              <div class="lg:col-span-4 p-6 rounded-3xl bg-sweet-almond border border-sweet-border space-y-5 sticky top-24">
+                <h2 class="font-serif font-bold text-xl text-sweet-espresso">Order Calculation</h2>
+
+                <div class="space-y-1.5">
+                  <label class="text-xs font-bold text-sweet-cocoa block">Promo Code (Try <span class="text-sweet-maroon">SWEET10</span>)</label>
+                  <div class="flex gap-2">
+                    <input id="cartPromoField" type="text" value="${state.promoCode}" placeholder="SWEET10" class="flex-1 px-3.5 py-2 rounded-full text-xs uppercase font-bold bg-sweet-ivory border border-sweet-border focus:outline-none focus:border-sweet-saffron" />
+                    <button type="button" onclick="applyPromo(document.getElementById('cartPromoField').value)" class="px-4 py-2 rounded-full maroon-btn text-white text-xs font-bold">
+                      Apply
+                    </button>
+                  </div>
+                </div>
+
+                <div class="space-y-2 pt-3 border-t border-sweet-border text-xs sm:text-sm">
+                  <div class="flex justify-between">
+                    <span class="text-sweet-cocoa">Items Subtotal</span>
+                    <span class="font-bold">${formatMoney(subtotalBDT)}</span>
+                  </div>
+                  ${giftAddonBDT > 0 ? `
+                    <div class="flex justify-between">
+                      <span class="text-sweet-cocoa">Festive Gift Box &amp; Card</span>
+                      <span class="font-bold">${formatMoney(giftAddonBDT)}</span>
+                    </div>
+                  ` : ''}
+                  ${discountBDT > 0 ? `
+                    <div class="flex justify-between text-sweet-pistachio font-bold">
+                      <span>Discount (SWEET10 -10%)</span>
+                      <span>-${formatMoney(discountBDT)}</span>
+                    </div>
+                  ` : ''}
+                  <div class="flex justify-between">
+                    <span class="text-sweet-cocoa">Delivery Charge</span>
+                    <span class="font-bold">${formatMoney(deliveryBDT)}</span>
+                  </div>
+                  <div class="flex justify-between items-baseline pt-3 border-t border-sweet-border">
+                    <span class="font-serif font-bold text-base">Total Payable</span>
+                    <span class="font-display font-extrabold text-2xl text-sweet-maroon">${formatMoney(totalBDT)}</span>
+                  </div>
+                </div>
+
+                <button onclick="navigateTo('order')" class="w-full py-3.5 px-6 rounded-full saffron-btn text-white font-bold text-sm shadow-sm">
+                  Proceed to Order →
+                </button>
+              </div>
+            </div>
+          `}
+        </section>
+      `;
+    }
+
+    // --- ORDER & CHECKOUT VIEW (/order + RECEIPT + ORDER TRACKER) ---
+    let checkoutPayment = 'Cash on Delivery';
+
+    function pickPayment(method) {
+      checkoutPayment = method;
+      renderView();
+    }
+
+    function submitSweetOrder(e) {
+      e.preventDefault();
+      const totals = computeCartTotals();
+      if (totals.items.length === 0) {
+        showToast('Your basket is empty. Add sweets first!', 'info');
+        navigateTo('products');
+        return;
+      }
+
+      const codeDigits = Math.floor(1000 + Math.random() * 9000);
+      const orderId = `#BSB-2026-${codeDigits}`;
+      const placedAt = new Date().toLocaleString('en-US', { dateStyle: 'medium', timeStyle: 'short' });
+
+      const record = {
+        orderId,
+        placedAt,
+        statusStep: 1, // 0: Order Received, 1: Preparing Fresh, 2: Out for Delivery
+        customer: {
+          name: document.getElementById('chkName').value.trim(),
+          phone: document.getElementById('chkPhone').value.trim(),
+          address: document.getElementById('chkAddress').value.trim(),
+          deliveryDate: document.getElementById('chkDate').value,
+          timeSlot: document.getElementById('chkSlot').value,
+          note: document.getElementById('chkNote').value.trim()
+        },
+        paymentMethod: checkoutPayment,
+        items: totals.items.map(i => ({
+          name: i.prod.name,
+          weight: i.weight,
+          qty: i.qty,
+          lineBDT: i.lineBDT
+        })),
+        subtotalBDT: totals.subtotalBDT,
+        giftAddonBDT: totals.giftAddonBDT,
+        discountBDT: totals.discountBDT,
+        deliveryBDT: totals.deliveryBDT,
+        totalBDT: totals.totalBDT
+      };
+
+      state.orders.unshift(record);
+      state.lastOrder = record;
+      state.cart = [];
+      state.giftBoxAddon = false;
+      state.promoCode = '';
+      saveState();
+      updateCartUI();
+      renderView();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+      showToast(`Order ${orderId} placed! Fresh preparation started.`);
+    }
+
+    function lookupOrderId() {
+      const q = (document.getElementById('lookupOrderInput')?.value || '').trim().toUpperCase();
+      if (!q) {
+        showToast('Enter an Order ID such as #BSB-2026-4821', 'info');
+        return;
+      }
+      const match = state.orders.find(o => o.orderId.toUpperCase().includes(q));
+      if (match) {
+        state.lastOrder = match;
+        renderView();
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+        showToast(`Showing receipt & status for ${match.orderId}`);
+      } else {
+        showToast(`No order found matching "${q}"`, 'info');
+      }
+    }
+
+    function renderOrderView() {
+      if (state.lastOrder) {
+        const ord = state.lastOrder;
+        const stages = ['Order Received', 'Preparing Fresh', 'Out for Delivery'];
+
+        return `
+          <section class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-14">
+            <div id="printableReceiptBox" class="rounded-3xl bg-sweet-almond border border-sweet-border p-6 sm:p-10 shadow-lg space-y-6">
+              <div class="text-center space-y-2 pb-5 border-b border-sweet-border">
+                <span class="inline-block px-3.5 py-1 rounded-full text-xs font-bold bg-sweet-pistachio/15 text-sweet-pistachio">✓ Fresh Order Confirmed</span>
+                <h1 class="font-serif font-extrabold text-2xl sm:text-3xl text-sweet-espresso">Thank You, ${ord.customer.name}!</h1>
+                <p class="text-xs sm:text-sm text-sweet-cocoa">
+                  Order ID: <strong class="text-sweet-maroon text-sm sm:text-base">${ord.orderId}</strong> • ${ord.placedAt}
+                </p>
+              </div>
+
+              <!-- Order Status Tracker -->
+              <div class="p-4 rounded-2xl bg-sweet-ivory border border-sweet-border">
+                <div class="text-[11px] font-bold uppercase tracking-wider text-sweet-cocoa mb-3">Live Kitchen &amp; Dispatch Status</div>
+                <div class="grid grid-cols-3 gap-2 text-center text-xs">
+                  ${stages.map((st, idx) => {
+                    const active = idx <= (ord.statusStep ?? 1);
+                    return `
+                      <div class="p-2.5 rounded-xl border ${active ? 'bg-sweet-maroon text-amber-50 border-sweet-maroon font-bold' : 'bg-sweet-almond text-sweet-cocoa border-sweet-border'}">
+                        <div class="text-[10px] opacity-80">Step ${idx + 1}</div>
+                        <div class="mt-0.5">${st}</div>
+                      </div>
+                    `;
+                  }).join('')}
+                </div>
+              </div>
+
+              <!-- Customer & Delivery Summary -->
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 text-xs sm:text-sm bg-sweet-ivory p-4 rounded-2xl border border-sweet-border">
+                <div>
+                  <span class="text-[11px] uppercase font-bold text-sweet-cocoa block">Delivery Address</span>
+                  <strong class="text-sweet-espresso">${ord.customer.address}</strong>
+                  <div class="text-xs text-sweet-cocoa mt-1">Phone: ${ord.customer.phone}</div>
+                </div>
+                <div class="sm:text-right">
+                  <span class="text-[11px] uppercase font-bold text-sweet-cocoa block">Schedule &amp; Payment</span>
+                  <strong class="text-sweet-espresso">${ord.customer.deliveryDate || 'Today'} (${ord.customer.timeSlot})</strong>
+                  <div class="text-xs text-sweet-maroon font-bold mt-1">Payment: ${ord.paymentMethod}</div>
+                </div>
+              </div>
+
+              ${ord.customer.note ? `
+                <div class="text-xs bg-sweet-ivory p-3.5 rounded-2xl border border-sweet-border">
+                  <strong>Special Note:</strong> ${ord.customer.note}
+                </div>
+              ` : ''}
+
+              <!-- Itemized Sweets -->
+              <div class="border border-sweet-border rounded-2xl overflow-hidden bg-sweet-ivory">
+                <table class="w-full text-left text-xs sm:text-sm">
+                  <thead class="bg-sweet-almond font-bold text-sweet-espresso">
+                    <tr>
+                      <th class="p-3">Item</th>
+                      <th class="p-3">Pack</th>
+                      <th class="p-3 text-center">Qty</th>
+                      <th class="p-3 text-right">Total</th>
+                    </tr>
+                  </thead>
+                  <tbody class="divide-y divide-sweet-border">
+                    ${ord.items.map(i => `
+                      <tr>
+                        <td class="p-3 font-semibold">${i.name}</td>
+                        <td class="p-3 text-sweet-cocoa">${i.weight}</td>
+                        <td class="p-3 text-center">${i.qty}</td>
+                        <td class="p-3 text-right font-bold">${formatMoney(i.lineBDT)}</td>
+                      </tr>
+                    `).join('')}
+                  </tbody>
+                </table>
+              </div>
+
+              <div class="flex flex-col items-end space-y-1 text-xs sm:text-sm">
+                <div class="flex justify-between w-full sm:w-64">
+                  <span class="text-sweet-cocoa">Subtotal:</span>
+                  <span>${formatMoney(ord.subtotalBDT)}</span>
+                </div>
+                ${ord.giftAddonBDT > 0 ? `
+                  <div class="flex justify-between w-full sm:w-64">
+                    <span class="text-sweet-cocoa">Gift Box &amp; Card:</span>
+                    <span>${formatMoney(ord.giftAddonBDT)}</span>
+                  </div>
+                ` : ''}
+                ${ord.discountBDT > 0 ? `
+                  <div class="flex justify-between w-full sm:w-64 text-sweet-pistachio font-bold">
+                    <span>Discount (SWEET10):</span>
+                    <span>-${formatMoney(ord.discountBDT)}</span>
+                  </div>
+                ` : ''}
+                <div class="flex justify-between w-full sm:w-64">
+                  <span class="text-sweet-cocoa">Delivery:</span>
+                  <span>${formatMoney(ord.deliveryBDT)}</span>
+                </div>
+                <div class="flex justify-between w-full sm:w-64 font-serif font-extrabold text-lg pt-2 border-t border-sweet-border text-sweet-maroon">
+                  <span>Total Amount:</span>
+                  <span>${formatMoney(ord.totalBDT)}</span>
+                </div>
+              </div>
+
+              <div class="no-print flex flex-col sm:flex-row gap-3 pt-4 border-t border-sweet-border">
+                <button onclick="window.print()" class="flex-1 py-3 px-5 rounded-full bg-sweet-ivory border border-sweet-border font-bold text-xs sm:text-sm hover:border-sweet-maroon transition-colors">
+                  🖨️ Print / Save Receipt
+                </button>
+                <button onclick="state.lastOrder = null; navigateTo('products');" class="flex-1 py-3 px-5 rounded-full saffron-btn text-white font-bold text-xs sm:text-sm">
+                  Order More Sweets
+                </button>
+              </div>
+            </div>
+          </section>
+        `;
+      }
+
+      const totals = computeCartTotals();
+      const payments = ['Cash on Delivery', 'bKash', 'Nagad', 'Rocket', 'Card'];
+      const todayISO = new Date().toISOString().split('T')[0];
+
+      return `
+        <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-14">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8">
+            <div>
+              <span class="text-xs font-bold uppercase tracking-wider text-sweet-saffron">Fresh Delivery Checkout</span>
+              <h1 class="font-serif font-extrabold text-3xl sm:text-4xl text-sweet-espresso mt-0.5">Place Your <span class="text-sweet-maroon">Sweet Order</span></h1>
+            </div>
+
+            <!-- Order ID Lookup Bar -->
+            <div class="flex items-center gap-2 bg-sweet-almond border border-sweet-border rounded-full p-1">
+              <input id="lookupOrderInput" type="text" placeholder="Track Order ID (#BSB-...)" class="bg-transparent text-xs px-3 py-1.5 focus:outline-none w-44 sm:w-52" />
+              <button type="button" onclick="lookupOrderId()" class="px-3.5 py-1.5 rounded-full maroon-btn text-white text-xs font-bold">
+                Track
+              </button>
+            </div>
+          </div>
+
+          ${totals.items.length === 0 ? `
+            <div class="max-w-lg mx-auto text-center py-14 px-6 rounded-3xl bg-sweet-almond border border-sweet-border mb-10">
+              <h2 class="font-serif font-bold text-2xl text-sweet-espresso mb-2">No Sweets in Your Basket</h2>
+              <p class="text-xs sm:text-sm text-sweet-cocoa mb-5">Add items from our menu to place a delivery order.</p>
+              <button onclick="navigateTo('products')" class="px-6 py-3 rounded-full saffron-btn text-white text-xs sm:text-sm font-bold">
+                Browse Sweets &amp; Bakery
+              </button>
+            </div>
+          ` : `
+            <form onsubmit="submitSweetOrder(event)" class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+              <!-- Left Column: Delivery & Payment Details -->
+              <div class="lg:col-span-7 p-6 sm:p-8 rounded-3xl bg-sweet-almond border border-sweet-border space-y-5">
+                <h2 class="font-serif font-bold text-xl text-sweet-espresso border-b border-sweet-border pb-3">1. Delivery &amp; Contact Information</h2>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                  <div>
+                    <label class="block text-xs font-bold mb-1.5">Full Name *</label>
+                    <input id="chkName" type="text" required placeholder="Your full name" class="w-full px-4 py-2.5 rounded-2xl text-xs sm:text-sm bg-sweet-ivory border border-sweet-border focus:outline-none focus:border-sweet-saffron" />
+                  </div>
+                  <div>
+                    <label class="block text-xs font-bold mb-1.5">Mobile / WhatsApp Number *</label>
+                    <input id="chkPhone" type="tel" required placeholder="+880 17XX-XXXXXX" class="w-full px-4 py-2.5 rounded-2xl text-xs sm:text-sm bg-sweet-ivory border border-sweet-border focus:outline-none focus:border-sweet-saffron" />
+                  </div>
+                </div>
+
+                <div>
+                  <label class="block text-xs font-bold mb-1.5">Delivery Area / Full Address *</label>
+                  <input id="chkAddress" type="text" required placeholder="House, road, area, landmark..." class="w-full px-4 py-2.5 rounded-2xl text-xs sm:text-sm bg-sweet-ivory border border-sweet-border focus:outline-none focus:border-sweet-saffron" />
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                  <div>
+                    <label class="block text-xs font-bold mb-1.5">Delivery Date *</label>
+                    <input id="chkDate" type="date" required value="${todayISO}" class="w-full px-4 py-2.5 rounded-2xl text-xs sm:text-sm bg-sweet-ivory border border-sweet-border focus:outline-none focus:border-sweet-saffron" />
+                  </div>
+                  <div>
+                    <label class="block text-xs font-bold mb-1.5">Preferred Time Slot</label>
+                    <select id="chkSlot" class="w-full px-4 py-2.5 rounded-2xl text-xs sm:text-sm bg-sweet-ivory border border-sweet-border focus:outline-none focus:border-sweet-saffron">
+                      <option>Morning (9:00 AM – 12:00 PM)</option>
+                      <option>Afternoon (12:00 PM – 5:00 PM)</option>
+                      <option>Evening (5:00 PM – 9:30 PM)</option>
+                    </select>
+                  </div>
+                </div>
+
+                <div>
+                  <label class="block text-xs font-bold mb-1.5">Special Note (Sweetness preference, gift card text, etc.)</label>
+                  <textarea id="chkNote" rows="3" placeholder="Optional note for our sweet makers & delivery rider..." class="w-full px-4 py-2.5 rounded-2xl text-xs sm:text-sm bg-sweet-ivory border border-sweet-border focus:outline-none focus:border-sweet-saffron"></textarea>
+                </div>
+
+                <!-- Payment Method Selector -->
+                <div class="pt-2 space-y-2.5">
+                  <label class="block text-xs font-bold uppercase tracking-wider text-sweet-cocoa">2. Select Payment Method</label>
+                  <div class="grid grid-cols-2 sm:grid-cols-5 gap-2">
+                    ${payments.map(pm => `
+                      <button type="button" onclick="pickPayment('${pm}')" class="py-2.5 px-3 rounded-2xl text-xs font-bold border transition-all ${checkoutPayment === pm ? 'bg-sweet-maroon text-amber-50 border-sweet-maroon shadow-2xs' : 'bg-sweet-ivory text-sweet-espresso border-sweet-border hover:border-sweet-saffron'}">
+                        ${pm}
+                      </button>
+                    `).join('')}
+                  </div>
+                </div>
+              </div>
+
+              <!-- Right Column: Order Summary -->
+              <div class="lg:col-span-5 p-6 sm:p-8 rounded-3xl bg-sweet-almond border border-sweet-border space-y-5 sticky top-24">
+                <h2 class="font-serif font-bold text-xl text-sweet-espresso border-b border-sweet-border pb-3">Order Summary</h2>
+
+                <div class="space-y-2.5 max-h-60 overflow-y-auto pr-1">
+                  ${totals.items.map(it => `
+                    <div class="flex items-start justify-between gap-2 text-xs sm:text-sm">
+                      <div>
+                        <div class="font-bold text-sweet-espresso">${it.prod.name}</div>
+                        <div class="text-xs text-sweet-cocoa">${it.weight} × ${it.qty}</div>
+                      </div>
+                      <span class="font-bold text-sweet-maroon shrink-0">${formatMoney(it.lineBDT)}</span>
+                    </div>
+                  `).join('')}
+                </div>
+
+                <div class="space-y-2 pt-3 border-t border-sweet-border text-xs sm:text-sm">
+                  <div class="flex justify-between">
+                    <span class="text-sweet-cocoa">Subtotal</span>
+                    <span class="font-bold">${formatMoney(totals.subtotalBDT)}</span>
+                  </div>
+                  ${totals.giftAddonBDT > 0 ? `
+                    <div class="flex justify-between">
+                      <span class="text-sweet-cocoa">Gift Box &amp; Card</span>
+                      <span class="font-bold">${formatMoney(totals.giftAddonBDT)}</span>
+                    </div>
+                  ` : ''}
+                  ${totals.discountBDT > 0 ? `
+                    <div class="flex justify-between text-sweet-pistachio font-bold">
+                      <span>Discount (SWEET10)</span>
+                      <span>-${formatMoney(totals.discountBDT)}</span>
+                    </div>
+                  ` : ''}
+                  <div class="flex justify-between">
+                    <span class="text-sweet-cocoa">Delivery Charge</span>
+                    <span class="font-bold">${formatMoney(totals.deliveryBDT)}</span>
+                  </div>
+                  <div class="flex justify-between items-baseline pt-3 border-t border-sweet-border">
+                    <span class="font-serif font-bold text-base">Total Payable</span>
+                    <span class="font-display font-extrabold text-2xl text-sweet-maroon">${formatMoney(totals.totalBDT)}</span>
+                  </div>
+                </div>
+
+                <button type="submit" class="w-full py-3.5 px-6 rounded-full saffron-btn text-white font-bold text-sm sm:text-base shadow-md">
+                  Place Fresh Order (${formatMoney(totals.totalBDT)})
+                </button>
+              </div>
+            </form>
+          `}
+
+          <!-- Saved Orders History -->
+          ${state.orders.length > 0 ? `
+            <div class="mt-12 pt-8 border-t border-sweet-border">
+              <h3 class="font-serif font-bold text-xl text-sweet-espresso mb-4">Your Placed Orders (${state.orders.length})</h3>
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                ${state.orders.map((o, idx) => `
+                  <div class="p-4 rounded-2xl bg-sweet-almond border border-sweet-border flex items-center justify-between gap-3">
+                    <div>
+                      <span class="font-bold text-sm text-sweet-maroon">${o.orderId}</span>
+                      <div class="text-xs text-sweet-cocoa">${o.placedAt} • ${o.paymentMethod}</div>
+                      <div class="font-extrabold text-sm mt-0.5">${formatMoney(o.totalBDT)}</div>
+                    </div>
+                    <button onclick="state.lastOrder = state.orders[${idx}]; renderView(); window.scrollTo({top:0, behavior:'smooth'});" class="px-4 py-2 rounded-full bg-sweet-ivory border border-sweet-border text-xs font-bold hover:border-sweet-maroon">
+                      View Receipt
+                    </button>
+                  </div>
+                `).join('')}
+              </div>
+            </div>
+          ` : ''}
+        </section>
+      `;
+    }
+
+    // --- CONTACT VIEW (/contact + FAQ ACCORDION) ---
+    function toggleFaqItem(idx) {
+      state.openFaq = state.openFaq === idx ? -1 : idx;
+      saveState();
+      renderView();
+    }
+
+    function submitContactInquiry(e) {
+      e.preventDefault();
+      const sender = document.getElementById('cntName')?.value.trim() || 'Guest';
+      showToast(`Thank you, ${sender}! Our Best Sweet and Bekaree team will reach out shortly.`);
+      e.target.reset();
+    }
+
+    function handleNewsletterSignup(e) {
+      e.preventDefault();
+      showToast('Subscribed! Welcome to Best Sweet and Bekaree festive alerts.');
+      e.target.reset();
+    }
+
+    function renderContactView() {
+      return `
+        <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-14">
+          <div class="max-w-2xl mx-auto text-center mb-10">
+            <span class="px-3.5 py-1 rounded-full text-xs font-bold bg-sweet-almond border border-sweet-border text-sweet-maroon">Weddings, Bulk Hampers &amp; Support</span>
+            <h1 class="font-serif font-extrabold text-3xl sm:text-4xl lg:text-5xl text-sweet-espresso mt-3">Contact <span class="text-sweet-maroon">Best Sweet</span> &amp; Bekaree</h1>
+            <p class="text-sm text-sweet-cocoa mt-2.5">Planning a wedding, corporate event, or large family sweet order? Reach out directly.</p>
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+            <!-- Inquiry Form -->
+            <div class="lg:col-span-7 p-6 sm:p-8 rounded-3xl bg-sweet-almond border border-sweet-border">
+              <h2 class="font-serif font-bold text-xl text-sweet-espresso mb-5">Send an Inquiry or Bulk Order Request</h2>
+              <form onsubmit="submitContactInquiry(event)" class="space-y-4">
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                  <div>
+                    <label class="block text-xs font-bold mb-1.5">Your Name *</label>
+                    <input id="cntName" type="text" required placeholder="Full name" class="w-full px-4 py-2.5 rounded-2xl text-xs sm:text-sm bg-sweet-ivory border border-sweet-border focus:outline-none focus:border-sweet-saffron" />
+                  </div>
+                  <div>
+                    <label class="block text-xs font-bold mb-1.5">Phone or Email *</label>
+                    <input type="text" required placeholder="+880 17XX-XXXXXX or email" class="w-full px-4 py-2.5 rounded-2xl text-xs sm:text-sm bg-sweet-ivory border border-sweet-border focus:outline-none focus:border-sweet-saffron" />
+                  </div>
+                </div>
+
+                <div>
+                  <label class="block text-xs font-bold mb-1.5">Inquiry Type</label>
+                  <select class="w-full px-4 py-2.5 rounded-2xl text-xs sm:text-sm bg-sweet-ivory border border-sweet-border focus:outline-none focus:border-sweet-saffron">
+                    <option>Home Delivery Support</option>
+                    <option>Wedding &amp; Event Bulk Order</option>
+                    <option>Corporate Festive Gift Boxes</option>
+                    <option>Custom Bakery Cake Request</option>
+                  </select>
+                </div>
+
+                <div>
+                  <label class="block text-xs font-bold mb-1.5">Message *</label>
+                  <textarea rows="4" required placeholder="Share sweet types, estimated weight/quantity, or event date..." class="w-full px-4 py-2.5 rounded-2xl text-xs sm:text-sm bg-sweet-ivory border border-sweet-border focus:outline-none focus:border-sweet-saffron"></textarea>
+                </div>
+
+                <button type="submit" class="px-7 py-3 rounded-full saffron-btn text-white text-xs sm:text-sm font-bold">
+                  Send Message →
+                </button>
+              </form>
+            </div>
+
+            <!-- Store Cards + FAQ -->
+            <div class="lg:col-span-5 space-y-6">
+              <div class="space-y-3">
+                <div class="p-4 rounded-2xl bg-sweet-almond border border-sweet-border">
+                  <div class="text-[11px] font-bold uppercase text-sweet-saffron">Showroom Address</div>
+                  <div class="font-bold text-sm text-sweet-espresso mt-0.5">Main Mishti &amp; Bakery Corner, Sadar Road</div>
+                </div>
+                <div class="p-4 rounded-2xl bg-sweet-almond border border-sweet-border">
+                  <div class="text-[11px] font-bold uppercase text-sweet-saffron">Hotline &amp; WhatsApp</div>
+                  <div class="font-bold text-sm text-sweet-espresso mt-0.5">+880 1700-000000</div>
+                </div>
+                <div class="p-4 rounded-2xl bg-sweet-almond border border-sweet-border flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+                  <div>
+                    <div class="text-[11px] font-bold uppercase text-sweet-saffron">Email</div>
+                    <div class="font-bold text-sm text-sweet-espresso mt-0.5">orders@bestsweetandbekaree.com</div>
+                  </div>
+                  <div>
+                    <div class="text-[11px] font-bold uppercase text-sweet-saffron">Opening Hours</div>
+                    <div class="font-bold text-sm text-sweet-espresso mt-0.5">8:00 AM – 11:00 PM</div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- FAQ Accordion -->
+              <div class="p-5 sm:p-6 rounded-3xl bg-sweet-almond border border-sweet-border space-y-2.5">
+                <h3 class="font-serif font-bold text-lg text-sweet-espresso mb-2">Frequently Asked Questions</h3>
+                ${FAQS.map((f, idx) => {
+                  const open = state.openFaq === idx;
+                  return `
+                    <div class="rounded-2xl bg-sweet-ivory border border-sweet-border overflow-hidden">
+                      <button type="button" onclick="toggleFaqItem(${idx})" class="w-full p-3.5 text-left flex items-center justify-between gap-3 text-xs sm:text-sm font-bold text-sweet-espresso">
+                        <span>${f.q}</span>
+                        <span class="text-sweet-maroon font-extrabold text-base shrink-0">${open ? '−' : '+'}</span>
+                      </button>
+                      ${open ? `<div class="px-3.5 pb-3.5 text-xs text-sweet-cocoa leading-relaxed border-t border-sweet-border/70 pt-2.5">${f.a}</div>` : ''}
+                    </div>
+                  `;
+                }).join('')}
+              </div>
+            </div>
+          </div>
+        </section>
+      `;
+    }
+
+    // =========================================================================
+    // 8. MASTER VIEW ROUTER & BOOTSTRAP
+    // =========================================================================
+    function renderView() {
+      const container = document.getElementById('mainView');
+      if (!container) return;
+
+      switch (state.view) {
+        case 'categories':
+          container.innerHTML = renderCategoriesView();
+          break;
+        case 'products':
+          container.innerHTML = renderProductsView();
+          break;
+        case 'gifts':
+          container.innerHTML = renderGiftsView();
+          break;
+        case 'cart':
+          container.innerHTML = renderCartPageView();
+          break;
+        case 'order':
+          container.innerHTML = renderOrderView();
+          break;
+        case 'contact':
+          container.innerHTML = renderContactView();
+          break;
+        case 'home':
+        default:
+          container.innerHTML = renderHomeView();
+          break;
+      }
+    }
+
+    window.addEventListener('DOMContentLoaded', () => {
+      document.getElementById('currencySymbolBadge').textContent = state.currency === 'BDT' ? '৳ BDT' : '$ USD';
+      updateNavActiveStyles();
+      updateCartUI();
+      renderView();
+    });
+  </script>
+</body>
+</html>
